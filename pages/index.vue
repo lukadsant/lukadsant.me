@@ -97,6 +97,14 @@ const experiences = [
 const formations = [
   {
     title: 'Ciências Sociais',
+    subtitle: 'Mestrado Acadêmico',
+    institution: 'UFPE',
+    badge: 'UFPE',
+    year: '2026 – presente',
+    desc: 'Pesquisa avançada com foco em dinâmicas socioculturais, metodologias investigativas complexas e análise de dados sociais.',
+  },
+  {
+    title: 'Ciências Sociais',
     subtitle: 'Bacharelado',
     institution: 'UFPE',
     badge: 'UFPE',
@@ -110,14 +118,6 @@ const formations = [
     badge: 'FUNDAJ',
     year: 'out–nov 2025',
     desc: 'Metodologias de planejamento, monitoramento de indicadores e gestão estratégica orientada a entregas públicas.',
-  },
-  {
-    title: 'Informática e Gestão',
-    subtitle: 'Formação Complementar',
-    institution: 'Neo Multicursos',
-    badge: 'NEO',
-    year: '2016 – 2017',
-    desc: 'Capacitação prática em ferramentas de produtividade, planilhas gerenciais e rotinas administrativas.',
   },
 ]
 
@@ -161,7 +161,7 @@ const skills = [
         <!-- Badge -->
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800/80 text-sm font-semibold text-gray-600 dark:text-gray-300 tracking-wide mb-6 border border-gray-200 dark:border-gray-700 shadow-sm cursor-default relative z-10">
           <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-          Cientista Social
+          Cientista Social • Mestranda
         </div>
 
         <!-- Floating Toolbox (Right) -->
@@ -423,7 +423,7 @@ const skills = [
               Sobre mim
             </h2>
             <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-              Cientista Social graduada pela UFPE, com formação prática em pesquisa e experiência acumulada em coleta, tratamento e análise de dados. Foco em investigar mercados e dinâmicas sociais para embasar decisões de negócio, aliando rigor metodológico à curiosidade analítica.
+              Cientista Social graduada e mestranda em Ciências Sociais pela UFPE, com formação prática em pesquisa e experiência acumulada em coleta, tratamento e análise de dados. Foco em investigar mercados e dinâmicas sociais para embasar decisões de negócio, aliando rigor metodológico à curiosidade analítica.
             </p>
           </div>
         </div>
