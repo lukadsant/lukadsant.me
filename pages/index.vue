@@ -154,42 +154,42 @@ const skills = [
 </script>
 
 <template>
-  <div class="min-h-screen bg-white text-gray-800 font-sans">
+  <div class="min-h-screen bg-white dark:bg-[#050505] text-gray-800 dark:text-gray-200 font-sans transition-colors duration-300">
     <!-- Hero Section -->
     <section class="max-w-5xl mx-auto px-6 pb-24 md:pb-32 pt-16 md:pt-20 flex flex-col items-center justify-center relative text-center">
       <div class="relative z-10 max-w-4xl mx-auto">
         <!-- Badge -->
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gray-100 text-sm font-semibold text-gray-600 tracking-wide mb-6 border border-gray-200 shadow-sm cursor-default relative z-10">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800/80 text-sm font-semibold text-gray-600 dark:text-gray-300 tracking-wide mb-6 border border-gray-200 dark:border-gray-700 shadow-sm cursor-default relative z-10">
           <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
           Cientista Social
         </div>
 
         <!-- Floating Toolbox (Right) -->
         <div class="absolute top-1/2 -right-36 md:-right-52 lg:-right-64 transform -translate-y-1/2 z-20 hover:scale-105 transition-transform duration-300 hidden md:block">
-          <div class="bg-gray-100/80 backdrop-blur-sm border border-gray-200 shadow-xl rounded-2xl p-4 flex flex-col gap-3 relative">
+          <div class="bg-gray-100/80 dark:bg-gray-800/80 backdrop-blur-sm border border-gray-200 dark:border-gray-700 shadow-xl rounded-2xl p-4 flex flex-col gap-3 relative">
             <div class="grid grid-cols-2 gap-3">
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Análise de Dados">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Análise de Dados">
                 📊
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Insights">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Insights">
                 💡
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Crescimento">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Crescimento">
                 📈
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Estratégia">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Estratégia">
                 🎯
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Pesquisa">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Pesquisa">
                 🔍
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Relatórios">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Relatórios">
                 📝
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Sociologia">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Sociologia">
                 🧠
               </div>
-              <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-xl shadow-sm border border-gray-200" title="Métodos">
+              <div class="w-10 h-10 rounded-xl bg-white dark:bg-gray-900 flex items-center justify-center text-xl shadow-sm border border-gray-200 dark:border-gray-700" title="Métodos">
                 ⚙️
               </div>
             </div>
@@ -199,15 +199,15 @@ const skills = [
         <!-- Floating Software Icons -->
         <div class="absolute -top-16 left-0 md:-top-10 md:-left-12 z-50 flex gap-4">
           <div class="animate-bounce" style="animation-duration: 4s;">
-            <img :src="currentLogo" class="w-16 h-16 md:w-24 md:h-24 drop-shadow-2xl transform -rotate-12 transition-all duration-700 ease-in-out rounded-xl bg-white/40 p-1" alt="Software Logo">
+            <img :src="currentLogo" class="w-16 h-16 md:w-24 md:h-24 drop-shadow-2xl transform -rotate-12 transition-all duration-700 ease-in-out rounded-xl bg-white/40 dark:bg-gray-800/50 p-1" alt="Software Logo">
           </div>
         </div>
 
         <!-- Catchphrase -->
-        <h1 class="max-w-2xl mx-auto text-4xl md:text-5xl font-black tracking-tight text-gray-900 leading-[1.1] mb-6">
+        <h1 class="max-w-2xl mx-auto text-4xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white leading-[1.1] mb-6">
           Traduzindo a complexidade<br>social em<br>
           <div class="relative inline-block mt-1">
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-500 to-gray-900 inline-block pr-1 border-r-4 border-gray-900 animate-blink">{{ currentWord }}</span>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-500 to-gray-900 dark:from-gray-300 dark:to-white inline-block pr-1 border-r-4 border-gray-900 dark:border-white animate-blink">{{ currentWord }}</span>
 
             <!-- Cursor Multiplayer -->
             <div class="absolute top-4 -right-16 z-50 flex flex-col items-start cursor-anim">
@@ -222,17 +222,17 @@ const skills = [
         </h1>
         <div class="absolute top-[58%] -left-36 md:-left-56 lg:-left-68 hidden md:flex flex-col items-center justify-center gap-4 z-20 transform -translate-y-1/2 scale-75 md:scale-90 origin-left">
           <!-- Small Photo -->
-          <div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-[6px] border-white shadow-2xl bg-gray-100 transform hover:scale-105 transition duration-300 flex-shrink-0 relative">
+          <div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-[6px] border-white dark:border-gray-800 shadow-2xl bg-gray-100 dark:bg-gray-900 transform hover:scale-105 transition duration-300 flex-shrink-0 relative">
             <!-- TODO: Place real image here. For now using placeholder -->
             <img src="/avatar.png" alt="Acácia Tavares" class="w-full h-full object-cover">
           </div>
 
           <!-- Badge (Spreadsheet Style) -->
-          <div class="inline-flex flex-col border border-gray-300 shadow-sm bg-white rounded-md cursor-default font-mono text-xs md:text-sm overflow-hidden transform -rotate-[18deg] hover:-translate-y-1 hover:-rotate-[18deg] transition duration-300 ml-10">
+          <div class="inline-flex flex-col border border-gray-300 dark:border-gray-700 shadow-sm bg-white dark:bg-gray-900 rounded-md cursor-default font-mono text-xs md:text-sm overflow-hidden transform -rotate-[18deg] hover:-translate-y-1 hover:-rotate-[18deg] transition duration-300 ml-10">
             <!-- Table Header -->
-            <div class="flex flex-row bg-gray-100 border-b border-gray-300 text-gray-500 font-bold select-none">
-              <div class="w-8 border-r border-gray-300" />
-              <div class="px-4 py-1 border-r border-gray-300 flex-1 text-center">
+            <div class="flex flex-row bg-gray-100 dark:bg-gray-800 border-b border-gray-300 dark:border-gray-700 text-gray-500 dark:text-gray-400 font-bold select-none">
+              <div class="w-8 border-r border-gray-300 dark:border-gray-700" />
+              <div class="px-4 py-1 border-r border-gray-300 dark:border-gray-700 flex-1 text-center">
                 A
               </div>
               <div class="px-4 py-1 flex-1 text-center">
@@ -240,13 +240,13 @@ const skills = [
               </div>
             </div>
             <!-- Table Row -->
-            <div class="flex flex-row text-gray-800">
-              <div class="w-8 bg-gray-100 border-r border-gray-300 flex items-center justify-center text-gray-400 font-bold select-none">
+            <div class="flex flex-row text-gray-800 dark:text-gray-200">
+              <div class="w-8 bg-gray-100 dark:bg-gray-800 border-r border-gray-300 dark:border-gray-700 flex items-center justify-center text-gray-400 dark:text-gray-500 font-bold select-none">
                 1
               </div>
-              <div class="px-4 py-2 border-r border-gray-200 flex items-center bg-white whitespace-nowrap">
+              <div class="px-4 py-2 border-r border-gray-200 dark:border-gray-700 flex items-center bg-white dark:bg-gray-900 whitespace-nowrap">
                 <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse mr-2" />
-                <span class="font-semibold font-sans text-gray-900">Acácia</span>
+                <span class="font-semibold font-sans text-gray-900 dark:text-white">Acácia</span>
               </div>
               <div class="px-4 py-2 flex items-center bg-white text-gray-900 font-sans font-semibold whitespace-nowrap">
                 Tavares
@@ -255,7 +255,7 @@ const skills = [
           </div>
         </div>
         <!-- Scroll CTA -->
-        <div class="mt-40 md:mt-48 w-full flex flex-col items-center justify-center text-gray-400 animate-bounce cursor-pointer hover:text-gray-600 transition-colors" onclick="document.getElementById('habilidades').scrollIntoView({behavior: 'smooth'})">
+        <div class="mt-40 md:mt-48 w-full flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 animate-bounce cursor-pointer hover:text-gray-600 dark:hover:text-gray-300 transition-colors" onclick="document.getElementById('habilidades').scrollIntoView({behavior: 'smooth'})">
           <span class="text-[10px] md:text-xs font-semibold tracking-widest uppercase mb-2">Descubra mais</span>
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
@@ -265,27 +265,27 @@ const skills = [
     </section>
 
     <!-- Skills Section -->
-    <section id="habilidades" ref="habilidadesRef" class="bg-gray-50 py-24">
+    <section id="habilidades" ref="habilidadesRef" class="bg-gray-50 dark:bg-[#0a0a0a] py-24 transition-colors duration-300">
       <div class="max-w-5xl mx-auto px-6">
         <div class="text-center mb-16">
-          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
             Habilidades & Competências
           </h2>
-          <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          <p class="text-gray-500 dark:text-gray-400 text-lg max-w-2xl mx-auto">
             Resumo das ferramentas e metodologias que compõem minha atuação profissional.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          <div v-for="(skill, i) in skills" :key="i" class="group bg-white p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-2 transition-all duration-500 overflow-hidden relative">
-            <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-6 text-2xl border border-blue-100/60 shadow-inner group-hover:scale-110 transition-transform duration-500">
+          <div v-for="(skill, i) in skills" :key="i" class="group bg-white dark:bg-gray-900/90 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-800/80 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-2 transition-all duration-500 overflow-hidden relative">
+            <div class="w-16 h-16 bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-6 text-2xl border border-blue-100/60 dark:border-blue-900/50 shadow-inner group-hover:scale-110 transition-transform duration-500">
               <div :class="skill.icon" class="w-8 h-8" />
             </div>
-            <h3 class="font-bold text-gray-900 text-lg leading-snug mb-3">
+            <h3 class="font-bold text-gray-900 dark:text-white text-lg leading-snug mb-3">
               {{ skill.name }}
             </h3>
             <p
-              class="text-gray-600 text-sm leading-relaxed transition-all duration-700 ease-out"
+              class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed transition-all duration-700 ease-out"
               :class="isSkillsVisible ? 'opacity-100 max-h-40 translate-y-0' : 'opacity-0 max-h-0 translate-y-2'"
               :style="{ transitionDelay: `${i * 150 + 200}ms` }"
             >
@@ -300,10 +300,10 @@ const skills = [
     <section id="experiencia" class="py-24">
       <div class="max-w-5xl mx-auto px-6">
         <div class="text-center mb-16">
-          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
             Experiência Profissional
           </h2>
-          <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          <p class="text-gray-500 dark:text-gray-400 text-lg max-w-2xl mx-auto">
             Minha trajetória prática e resultados em diferentes frentes de atuação.
           </p>
         </div>
@@ -314,40 +314,40 @@ const skills = [
             <button
               v-for="(exp, i) in experiences" :key="i"
               class="text-left p-6 rounded-3xl transition-all duration-300 border-2"
-              :class="activeExp === i ? 'bg-gray-900 text-white border-gray-900 shadow-xl shadow-gray-900/10 scale-[1.02]' : 'bg-white text-gray-700 border-gray-100 hover:border-gray-300 hover:bg-gray-50'"
+              :class="activeExp === i ? 'bg-gray-900 text-white border-gray-900 dark:bg-white dark:text-gray-950 dark:border-white shadow-xl shadow-gray-900/10 scale-[1.02]' : 'bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800/60'"
               @click="activeExp = i"
             >
-              <h3 class="font-bold text-xl mb-1 transition-colors" :class="activeExp === i ? 'text-white' : 'text-gray-900'">
+              <h3 class="font-bold text-xl mb-1 transition-colors" :class="activeExp === i ? 'text-white dark:text-gray-950' : 'text-gray-900 dark:text-white'">
                 {{ exp.title }}
               </h3>
-              <p class="text-sm font-medium" :class="activeExp === i ? 'text-gray-300' : 'text-gray-500'">
+              <p class="text-sm font-medium" :class="activeExp === i ? 'text-gray-300 dark:text-gray-700' : 'text-gray-500 dark:text-gray-400'">
                 @ {{ exp.company }}
               </p>
             </button>
           </div>
 
           <!-- Detail Panel -->
-          <div class="w-full lg:w-7/12 bg-white rounded-[2rem] p-8 lg:p-12 border border-gray-100 shadow-2xl shadow-gray-200/50 relative overflow-hidden flex flex-col justify-center">
-            <div class="absolute -top-24 -right-24 w-64 h-64 bg-gray-50 rounded-full blur-3xl" />
+          <div class="w-full lg:w-7/12 bg-white dark:bg-gray-900 rounded-[2rem] p-8 lg:p-12 border border-gray-100 dark:border-gray-800 shadow-2xl shadow-gray-200/50 dark:shadow-none relative overflow-hidden flex flex-col justify-center">
+            <div class="absolute -top-24 -right-24 w-64 h-64 bg-gray-50 dark:bg-gray-800/30 rounded-full blur-3xl" />
 
             <div class="relative z-10">
-              <div class="inline-block px-3 py-1 bg-gray-100 text-gray-600 rounded-lg text-sm font-bold tracking-wider mb-6">
+              <div class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-lg text-sm font-bold tracking-wider mb-6">
                 {{ experiences[activeExp].year }}
               </div>
-              <h3 class="text-3xl font-black text-gray-900 mb-2 leading-tight">
+              <h3 class="text-3xl font-black text-gray-900 dark:text-white mb-2 leading-tight">
                 {{ experiences[activeExp].title }}
               </h3>
-              <p class="text-xl text-gray-500 font-medium mb-10">
+              <p class="text-xl text-gray-500 dark:text-gray-400 font-medium mb-10">
                 {{ experiences[activeExp].company }}
               </p>
 
-              <div class="space-y-6 text-gray-700 leading-relaxed text-lg">
+              <div class="space-y-6 text-gray-700 dark:text-gray-300 leading-relaxed text-lg">
                 <p class="flex items-start gap-4">
-                  <span class="mt-2.5 w-2 h-2 rounded-full bg-gray-900 flex-shrink-0 shadow-sm" />
+                  <span class="mt-2.5 w-2 h-2 rounded-full bg-gray-900 dark:bg-blue-400 flex-shrink-0 shadow-sm" />
                   <span>{{ experiences[activeExp].desc1 }}</span>
                 </p>
                 <p class="flex items-start gap-4">
-                  <span class="mt-2.5 w-2 h-2 rounded-full bg-gray-900 flex-shrink-0 shadow-sm" />
+                  <span class="mt-2.5 w-2 h-2 rounded-full bg-gray-900 dark:bg-blue-400 flex-shrink-0 shadow-sm" />
                   <span>{{ experiences[activeExp].desc2 }}</span>
                 </p>
               </div>
@@ -412,17 +412,17 @@ const skills = [
     </section>
 
     <!-- Sobre Mim -->
-    <section id="sobre" class="py-24 bg-white">
+    <section id="sobre" class="py-24 bg-white dark:bg-[#050505] transition-colors duration-300">
       <div class="max-w-5xl mx-auto px-6">
-        <div class="bg-gray-50 rounded-[2rem] p-8 md:p-12 shadow-sm border border-gray-100 flex flex-col md:flex-row items-center gap-10">
-          <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 rounded-full overflow-hidden border-4 border-white shadow-lg bg-gray-200">
+        <div class="bg-gray-50 dark:bg-gray-900/90 rounded-[2rem] p-8 md:p-12 shadow-sm border border-gray-100 dark:border-gray-800/80 flex flex-col md:flex-row items-center gap-10">
+          <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 rounded-full overflow-hidden border-4 border-white dark:border-gray-800 shadow-lg bg-gray-200 dark:bg-gray-800">
             <img src="/avatar.png" alt="Acácia Tavares" class="w-full h-full object-cover">
           </div>
           <div class="flex-1 text-center md:text-left">
-            <h2 class="text-3xl font-bold text-gray-900 mb-4">
+            <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">
               Sobre mim
             </h2>
-            <p class="text-lg text-gray-600 leading-relaxed">
+            <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
               Cientista Social graduada pela UFPE, com formação prática em pesquisa e experiência acumulada em coleta, tratamento e análise de dados. Foco em investigar mercados e dinâmicas sociais para embasar decisões de negócio, aliando rigor metodológico à curiosidade analítica.
             </p>
           </div>
@@ -431,22 +431,22 @@ const skills = [
     </section>
 
     <!-- Footer -->
-    <footer id="contato" class="bg-white py-20 border-t border-gray-100 text-center no-copyright">
+    <footer id="contato" class="bg-white dark:bg-[#050505] py-20 border-t border-gray-100 dark:border-gray-800/80 text-center no-copyright transition-colors duration-300">
       <div class="max-w-3xl mx-auto px-6">
-        <h2 class="text-4xl font-bold mb-6 text-gray-900">
+        <h2 class="text-4xl font-bold mb-6 text-gray-900 dark:text-white">
           Vamos conversar?
         </h2>
-        <p class="text-gray-500 mb-8 text-lg">
+        <p class="text-gray-500 dark:text-gray-400 mb-8 text-lg">
           Olinda, Pernambuco | (81) 9 8796-0654
         </p>
         <div class="flex flex-wrap justify-center gap-4 mb-16">
-          <a href="mailto:acaciatavares003@gmail.com" class="px-6 py-3.5 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition shadow-lg font-medium text-base inline-flex items-center gap-2">
+          <a href="mailto:acaciatavares003@gmail.com" class="px-6 py-3.5 bg-gray-900 dark:bg-white text-white dark:text-gray-950 rounded-xl hover:bg-gray-800 dark:hover:bg-gray-100 transition shadow-lg font-medium text-base inline-flex items-center gap-2">
             <div class="i-ri-mail-line text-lg" /> Enviar um E-mail
           </a>
           <a href="https://www.linkedin.com/in/acaciatavares/" target="_blank" class="px-6 py-3.5 bg-[#0077B5] text-white rounded-xl hover:opacity-90 transition shadow-lg font-medium text-base inline-flex items-center gap-2">
             <div class="i-ri-linkedin-box-fill text-lg" /> LinkedIn
           </a>
-          <a href="http://lattes.cnpq.br/6059128932814842" target="_blank" class="px-6 py-3.5 bg-gray-100 text-gray-800 hover:bg-gray-200 border border-gray-200 rounded-xl transition shadow-sm font-medium text-base inline-flex items-center gap-2">
+          <a href="http://lattes.cnpq.br/6059128932814842" target="_blank" class="px-6 py-3.5 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 rounded-xl transition shadow-sm font-medium text-base inline-flex items-center gap-2">
             <div class="i-simple-icons-discourse text-lg text-blue-600" /> Currículo Lattes
           </a>
           <a href="https://www.instagram.com/tavar.es" target="_blank" class="px-6 py-3.5 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-xl hover:opacity-90 transition shadow-lg font-medium text-base inline-flex items-center gap-2">
