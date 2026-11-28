@@ -180,7 +180,7 @@ const formations = [
     institution: 'Universidade Federal de Pernambuco (UFPE)',
     badge: 'UFPE',
     year: '2021 – 2026',
-    desc: 'Formação rigorosa em teoria social, métodos qualitativos e quantitativos, antropologia, sociologia política e desenho de pesquisa empírica.',
+    desc: 'Formação sólida em teoria social, métodos qualitativos e quantitativos, antropologia, sociologia política e desenho de pesquisa empírica.',
     status: 'Graduada',
     featured: false,
   },
@@ -205,8 +205,8 @@ const formations = [
         <!-- Coluna de Texto e Identidade -->
         <div class="lg:col-span-7 flex flex-col items-start text-left">
           <!-- Badge de Qualificação -->
-          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 text-xs sm:text-sm font-semibold tracking-wide border border-blue-200/80 dark:border-blue-800/60 mb-6 shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400 animate-pulse" />
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs sm:text-sm font-semibold tracking-wide border border-emerald-200/80 dark:border-emerald-800/60 mb-6 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 animate-pulse" />
             <span>Cientista Social • Mestranda em Antropologia (UFPE)</span>
           </div>
 
@@ -218,7 +218,7 @@ const formations = [
           <!-- Proposta de Valor com Typewriter -->
           <p class="text-xl sm:text-2xl text-gray-700 dark:text-gray-200 font-medium leading-relaxed mb-4 min-h-[4rem] sm:min-h-[2.8rem]">
             Traduzindo a complexidade social e humana em
-            <span class="inline-block text-blue-600 dark:text-blue-400 font-bold border-r-2 border-blue-600 dark:border-blue-400 pr-1 animate-blink">
+            <span class="inline-block text-emerald-600 dark:text-emerald-400 font-bold border-r-2 border-emerald-600 dark:border-emerald-400 pr-1 animate-blink">
               {{ currentHeroWord }}
             </span>
           </p>
@@ -243,7 +243,7 @@ const formations = [
               rel="noopener noreferrer"
               class="w-full sm:w-auto px-5 py-3 rounded-xl bg-gray-100 hover:bg-gray-200/80 dark:bg-gray-800/80 dark:hover:bg-gray-700/80 text-gray-800 dark:text-gray-200 font-semibold text-sm border border-gray-200/80 dark:border-gray-700/80 transition-all flex items-center justify-center gap-2"
             >
-              <div class="i-simple-icons-discourse text-blue-600 dark:text-blue-400 text-sm" />
+              <div class="i-simple-icons-discourse text-emerald-600 dark:text-emerald-400 text-sm" />
               <span>Currículo Lattes</span>
             </a>
 
@@ -267,7 +267,7 @@ const formations = [
                 :key="tool.name"
                 class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-gray-50 dark:bg-gray-900/90 text-gray-700 dark:text-gray-300 text-xs font-medium border border-gray-200 dark:border-gray-800"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-500" />
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 {{ tool.name }}
               </span>
             </div>
@@ -278,7 +278,7 @@ const formations = [
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
           <div class="relative group">
             <!-- Efeito de brilho sutil no fundo -->
-            <div class="absolute -inset-2 bg-gradient-to-tr from-blue-500/20 via-indigo-500/10 to-transparent rounded-[2.5rem] blur-xl opacity-70 group-hover:opacity-100 transition duration-500" />
+            <div class="absolute -inset-2 bg-gradient-to-tr from-emerald-500/20 via-teal-500/10 to-transparent rounded-[2.5rem] blur-xl opacity-70 group-hover:opacity-100 transition duration-500" />
 
             <!-- Container da Foto -->
             <div class="relative w-72 h-88 sm:w-80 sm:h-98 rounded-[2rem] overflow-hidden border-4 border-white dark:border-gray-800/90 shadow-2xl bg-gray-100 dark:bg-gray-900">
@@ -293,7 +293,7 @@ const formations = [
                 <p class="font-bold text-lg leading-tight">
                   Acácia Tavares
                 </p>
-                <p class="text-xs text-blue-300 font-medium mt-0.5">
+                <p class="text-xs text-emerald-300 font-medium mt-0.5">
                   UFPE • Recife / Olinda, PE
                 </p>
               </div>
@@ -320,7 +320,7 @@ const formations = [
 
             <!-- Card Flutuante de Credencial (Inferior Esquerdo) -->
             <div class="absolute -bottom-5 -left-4 sm:-left-8 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md p-3.5 rounded-2xl border border-gray-200 dark:border-gray-700/80 shadow-xl flex items-center gap-3 z-20">
-              <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/80 text-blue-600 dark:text-blue-400 flex items-center justify-center font-black text-sm border border-blue-100 dark:border-blue-900/60">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-black text-sm border border-emerald-100 dark:border-emerald-900/60">
                 PPGA
               </div>
               <div class="text-left pr-2">
@@ -342,7 +342,7 @@ const formations = [
       <div class="max-w-6xl mx-auto px-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div class="lg:col-span-7">
-            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2 block">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2 block">
               Apresentação Profissional
             </span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-950 dark:text-white mb-6 tracking-tight">
@@ -364,7 +364,7 @@ const formations = [
           <!-- Pilares de Valor / Destaques -->
           <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
             <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200/80 dark:border-gray-800 shadow-sm">
-              <div class="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center text-lg mb-3">
+              <div class="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-lg mb-3">
                 <div class="i-carbon-microscope" />
               </div>
               <h3 class="font-bold text-gray-900 dark:text-white text-base mb-1">
@@ -376,7 +376,7 @@ const formations = [
             </div>
 
             <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200/80 dark:border-gray-800 shadow-sm">
-              <div class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-lg mb-3">
+              <div class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950/60 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg mb-3">
                 <div class="i-carbon-chart-combo" />
               </div>
               <h3 class="font-bold text-gray-900 dark:text-white text-base mb-1">
@@ -388,7 +388,7 @@ const formations = [
             </div>
 
             <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200/80 dark:border-gray-800 shadow-sm sm:col-span-2 lg:col-span-1">
-              <div class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950/60 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg mb-3">
+              <div class="w-9 h-9 rounded-xl bg-green-50 dark:bg-green-950/60 text-green-600 dark:text-green-400 flex items-center justify-center text-lg mb-3">
                 <div class="i-carbon-presentation-file" />
               </div>
               <h3 class="font-bold text-gray-900 dark:text-white text-base mb-1">
@@ -406,7 +406,7 @@ const formations = [
     <!-- 3. HABILIDADES & COMPETÊNCIAS -->
     <section id="habilidades" class="py-24 max-w-6xl mx-auto px-6">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2 block">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2 block">
           Domínio Técnico & Metodológico
         </span>
         <h2 class="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white mb-4 tracking-tight">
@@ -424,7 +424,7 @@ const formations = [
           class="p-8 rounded-3xl bg-white dark:bg-gray-900/80 border border-gray-200/80 dark:border-gray-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
         >
           <div>
-            <div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-6 text-2xl border border-blue-100/80 dark:border-blue-900/50 shadow-inner">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-6 text-2xl border border-emerald-100/80 dark:border-emerald-900/50 shadow-inner">
               <div :class="pillar.icon" />
             </div>
             <h3 class="text-xl font-bold text-gray-950 dark:text-white mb-3">
@@ -453,7 +453,7 @@ const formations = [
     <section id="experiencia" class="py-24 bg-gray-50/70 dark:bg-gray-950/60 border-y border-gray-100 dark:border-gray-800/70 transition-colors duration-300">
       <div class="max-w-6xl mx-auto px-6">
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2 block">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2 block">
             Trajetória Prática
           </span>
           <h2 class="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white mb-4 tracking-tight">
@@ -477,7 +477,7 @@ const formations = [
               @click="activeExp = i"
             >
               <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold uppercase tracking-wider" :class="activeExp === i ? 'text-blue-300 dark:text-blue-600' : 'text-blue-600 dark:text-blue-400'">
+                <span class="text-xs font-bold uppercase tracking-wider" :class="activeExp === i ? 'text-emerald-300 dark:text-emerald-600' : 'text-emerald-600 dark:text-emerald-400'">
                   {{ exp.company }}
                 </span>
                 <span class="text-xs font-semibold" :class="activeExp === i ? 'text-gray-300 dark:text-gray-700' : 'text-gray-500 dark:text-gray-400'">
@@ -495,7 +495,7 @@ const formations = [
             <div>
               <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-6 border-b border-gray-100 dark:border-gray-800">
                 <div>
-                  <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 block mb-1">
+                  <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 block mb-1">
                     {{ experiences[activeExp].roleType }}
                   </span>
                   <h3 class="text-2xl sm:text-3xl font-black text-gray-950 dark:text-white leading-tight">
@@ -514,11 +514,11 @@ const formations = [
               <!-- Descrição de Responsabilidades -->
               <div class="space-y-4 text-base text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
                 <div class="flex items-start gap-3.5">
-                  <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400 mt-2 flex-shrink-0" />
+                  <span class="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 mt-2 flex-shrink-0" />
                   <span>{{ experiences[activeExp].desc1 }}</span>
                 </div>
                 <div class="flex items-start gap-3.5">
-                  <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400 mt-2 flex-shrink-0" />
+                  <span class="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 mt-2 flex-shrink-0" />
                   <span>{{ experiences[activeExp].desc2 }}</span>
                 </div>
               </div>
@@ -547,7 +547,7 @@ const formations = [
     <!-- 5. FORMAÇÃO ACADÊMICA -->
     <section id="formacao" class="py-24 max-w-6xl mx-auto px-6">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2 block">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2 block">
           Base Teórica & Qualificações
         </span>
         <h2 class="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white mb-4 tracking-tight">
@@ -564,13 +564,13 @@ const formations = [
           :key="i"
           class="rounded-3xl p-8 border flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5"
           :class="form.featured
-            ? 'bg-gradient-to-b from-blue-50/70 to-white dark:from-blue-950/20 dark:to-gray-900 border-blue-200 dark:border-blue-900/60 shadow-lg'
+            ? 'bg-gradient-to-b from-emerald-50/70 to-white dark:from-emerald-950/20 dark:to-gray-900 border-emerald-200 dark:border-emerald-900/60 shadow-lg'
             : 'bg-white dark:bg-gray-900 border-gray-200/80 dark:border-gray-800 shadow-sm'"
         >
           <div>
             <!-- Header do Card -->
             <div class="flex items-center justify-between mb-4">
-              <span class="px-2.5 py-1 rounded-lg text-xs font-black tracking-wider" :class="form.featured ? 'bg-blue-600 text-white' : 'bg-gray-900 dark:bg-gray-100 text-white dark:text-gray-950'">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-black tracking-wider" :class="form.featured ? 'bg-emerald-600 text-white' : 'bg-gray-900 dark:bg-gray-100 text-white dark:text-gray-950'">
                 {{ form.badge }}
               </span>
               <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-gray-700">
@@ -578,7 +578,7 @@ const formations = [
               </span>
             </div>
 
-            <div class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2">
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">
               {{ form.level }}
             </div>
 
@@ -597,7 +597,7 @@ const formations = [
 
           <div class="mt-8 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs font-semibold">
             <span class="inline-flex items-center gap-1.5 text-gray-700 dark:text-gray-300">
-              <span class="w-2 h-2 rounded-full" :class="form.featured ? 'bg-blue-500 animate-pulse' : 'bg-emerald-500'" />
+              <span class="w-2 h-2 rounded-full" :class="form.featured ? 'bg-emerald-500 animate-pulse' : 'bg-emerald-500'" />
               {{ form.status }}
             </span>
           </div>
@@ -610,7 +610,7 @@ const formations = [
           href="http://lattes.cnpq.br/6059128932814842"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+          class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:underline"
         >
           <div class="i-simple-icons-discourse" />
           <span>Consultar histórico completo de produções e projetos no Currículo Lattes</span>
@@ -622,7 +622,7 @@ const formations = [
     <!-- 6. CONTATO & REDES (SEÇÃO FINAL) -->
     <footer id="contato" class="py-24 bg-gray-50/80 dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800/80 transition-colors duration-300 no-copyright">
       <div class="max-w-4xl mx-auto px-6 text-center">
-        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2 block">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2 block">
           Vamos Conversar?
         </span>
         <h2 class="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white mb-4 tracking-tight">
@@ -630,7 +630,7 @@ const formations = [
         </h2>
         <p class="text-gray-600 dark:text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed min-h-[3rem]">
           Disponível para
-          <span class="inline-block font-semibold text-blue-600 dark:text-blue-400 border-r-2 border-blue-600 dark:border-blue-400 pr-1 animate-blink">
+          <span class="inline-block font-semibold text-emerald-600 dark:text-emerald-400 border-r-2 border-emerald-600 dark:border-emerald-400 pr-1 animate-blink">
             {{ currentContactWord }}
           </span>
         </p>
@@ -638,12 +638,12 @@ const formations = [
         <!-- Informações de Contato Direto -->
         <div class="inline-flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-gray-700 dark:text-gray-300 mb-10 bg-white dark:bg-gray-900 px-6 py-3.5 rounded-2xl border border-gray-200/80 dark:border-gray-800 shadow-sm">
           <div class="flex items-center gap-2">
-            <div class="i-ri-map-pin-line text-blue-600 dark:text-blue-400" />
+            <div class="i-ri-map-pin-line text-emerald-600 dark:text-emerald-400" />
             <span>Recife / Olinda, Pernambuco</span>
           </div>
           <span class="hidden sm:inline text-gray-300 dark:text-gray-700">•</span>
-          <a href="tel:+5581987960654" class="flex items-center gap-2 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-            <div class="i-ri-phone-line text-blue-600 dark:text-blue-400" />
+          <a href="tel:+5581987960654" class="flex items-center gap-2 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+            <div class="i-ri-phone-line text-emerald-600 dark:text-emerald-400" />
             <span>(81) 9 8796-0654</span>
           </a>
         </div>
@@ -674,7 +674,7 @@ const formations = [
             rel="noopener noreferrer"
             class="px-6 py-3.5 bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl transition shadow-sm font-semibold text-sm inline-flex items-center gap-2"
           >
-            <div class="i-simple-icons-discourse text-blue-600 dark:text-blue-400 text-base" />
+            <div class="i-simple-icons-discourse text-emerald-600 dark:text-emerald-400 text-base" />
             <span>Lattes</span>
           </a>
 
