@@ -1,7 +1,92 @@
 <script setup>
-import { ref } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
 
 const activeExp = ref(0)
+
+// Ferramentas para o badge dinâmico no topo direito da foto
+const heroTools = [
+  { name: 'IBM SPSS', icon: '/IBM SPSS Statistics.svg', desc: 'Análise Estatística' },
+  { name: 'Power BI', icon: '/New_Power_BI_Logo.svg', desc: 'Dashboards & BI' },
+  { name: 'Excel Avançado', icon: '/Microsoft_Office_Excel_(2019–2025).svg', desc: 'Modelagem de Dados' },
+  { name: 'Epi Info', icon: '/EpiInfoIcon.png', desc: 'Epidemiologia & Dados' },
+]
+const currentToolIndex = ref(0)
+let toolInterval = null
+
+// Composable reutilizável para o efeito Typewriter
+function useTypewriter(words, typeSpeed = 70, deleteSpeed = 35, pauseEnd = 2000, pauseStart = 400) {
+  const text = ref('')
+  let timer = null
+
+  onMounted(() => {
+    let wordIndex = 0
+    let isDeleting = false
+    let charIndex = 0
+
+    function step() {
+      const current = words[wordIndex]
+      if (isDeleting) {
+        text.value = current.substring(0, charIndex - 1)
+        charIndex--
+      }
+      else {
+        text.value = current.substring(0, charIndex + 1)
+        charIndex++
+      }
+
+      let speed = isDeleting ? deleteSpeed : typeSpeed
+
+      if (!isDeleting && charIndex === current.length) {
+        speed = pauseEnd
+        isDeleting = true
+      }
+      else if (isDeleting && charIndex === 0) {
+        isDeleting = false
+        wordIndex = (wordIndex + 1) % words.length
+        speed = pauseStart
+      }
+
+      timer = setTimeout(step, speed)
+    }
+
+    step()
+  })
+
+  onUnmounted(() => {
+    if (timer)
+      clearTimeout(timer)
+  })
+
+  return text
+}
+
+const heroWords = [
+  'pesquisa aplicada.',
+  'análise de dados.',
+  'insights etnográficos.',
+  'estratégia e decisão.',
+  'inteligência de impacto.',
+]
+const currentHeroWord = useTypewriter(heroWords, 75, 40, 2200, 350)
+
+const contactWords = [
+  'pesquisas de campo e diagnósticos etnográficos.',
+  'análise estatística e modelagem em SPSS.',
+  'dashboards e relatórios analíticos no Power BI.',
+  'consultoria em projetos sociais e políticas públicas.',
+]
+const currentContactWord = useTypewriter(contactWords, 65, 30, 2400, 400)
+
+onMounted(() => {
+  toolInterval = setInterval(() => {
+    currentToolIndex.value = (currentToolIndex.value + 1) % heroTools.length
+  }, 2800)
+})
+
+onUnmounted(() => {
+  if (toolInterval)
+    clearInterval(toolInterval)
+})
 
 const tools = [
   { name: 'IBM SPSS', category: 'Estatística' },
@@ -80,12 +165,12 @@ const experiences = [
 
 const formations = [
   {
-    title: 'Ciências Sociais',
+    title: 'Antropologia',
     level: 'Mestrado Acadêmico',
-    institution: 'Universidade Federal de Pernambuco (UFPE)',
-    badge: 'UFPE',
+    institution: 'Universidade Federal de Pernambuco (PPGA/UFPE)',
+    badge: 'PPGA',
     year: '2026 – presente',
-    desc: 'Pesquisa científica em nível avançado, com foco em dinâmicas socioculturais, metodologias investigativas complexas e análise de dados sociais.',
+    desc: 'Pesquisa avançada com foco em antropologia social e urbana, dinâmicas socioculturais, metodologias etnográficas e análise de dados sociais.',
     status: 'Em andamento',
     featured: true,
   },
@@ -95,7 +180,7 @@ const formations = [
     institution: 'Universidade Federal de Pernambuco (UFPE)',
     badge: 'UFPE',
     year: '2021 – 2026',
-    desc: 'Formação rigorosa em teoria social, métodos qualitativos e quantitativos, antropologia, sociologia política e desenho de pesquisa de campo.',
+    desc: 'Formação rigorosa em teoria social, métodos qualitativos e quantitativos, antropologia, sociologia política e desenho de pesquisa empírica.',
     status: 'Graduada',
     featured: false,
   },
@@ -122,7 +207,7 @@ const formations = [
           <!-- Badge de Qualificação -->
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 text-xs sm:text-sm font-semibold tracking-wide border border-blue-200/80 dark:border-blue-800/60 mb-6 shadow-sm">
             <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400 animate-pulse" />
-            <span>Cientista Social • Mestranda UFPE</span>
+            <span>Cientista Social • Mestranda em Antropologia (UFPE)</span>
           </div>
 
           <!-- Nome Proeminente -->
@@ -130,13 +215,16 @@ const formations = [
             Acácia Tavares
           </h1>
 
-          <!-- Proposta de Valor / Headline Editorial -->
-          <p class="text-xl sm:text-2xl text-gray-700 dark:text-gray-200 font-medium leading-relaxed mb-4">
-            Traduzindo a complexidade de dados e dinâmicas sociais em inteligência analítica e decisões de impacto.
+          <!-- Proposta de Valor com Typewriter -->
+          <p class="text-xl sm:text-2xl text-gray-700 dark:text-gray-200 font-medium leading-relaxed mb-4 min-h-[4rem] sm:min-h-[2.8rem]">
+            Traduzindo a complexidade social e humana em
+            <span class="inline-block text-blue-600 dark:text-blue-400 font-bold border-r-2 border-blue-600 dark:border-blue-400 pr-1 animate-blink">
+              {{ currentHeroWord }}
+            </span>
           </p>
 
-          <p class="text-base sm:text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8 max-w-2xl">
-            Pesquisa social aplicada com sólida bagagem metodológica, integrando coleta em campo, tratamento estatístico em SPSS e visualização estratégica em Power BI.
+          <p class="text-base sm:text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8 max-w-2xl font-normal">
+            Pesquisa social aplicada com sólida bagagem metodológica, integrando imersão de campo, tratamento estatístico em SPSS e visualização estratégica em Power BI.
           </p>
 
           <!-- Botões de Ação Imediata -->
@@ -211,17 +299,36 @@ const formations = [
               </div>
             </div>
 
-            <!-- Card Flutuante de Credencial -->
+            <!-- Badge Flutuante de Ferramentas (Superior Direito) -->
+            <div class="absolute -top-4 -right-3 sm:-top-5 sm:-right-5 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md p-2.5 sm:p-3 rounded-2xl border border-gray-200 dark:border-gray-700/80 shadow-xl flex items-center gap-3 z-20 transition-all duration-300">
+              <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gray-50 dark:bg-gray-800 p-2 flex items-center justify-center border border-gray-100 dark:border-gray-700 shadow-inner">
+                <img
+                  :src="heroTools[currentToolIndex].icon"
+                  :alt="heroTools[currentToolIndex].name"
+                  class="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
+                >
+              </div>
+              <div class="text-left pr-1 sm:pr-2">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  Ferramenta
+                </div>
+                <div class="text-xs font-bold text-gray-900 dark:text-white whitespace-nowrap">
+                  {{ heroTools[currentToolIndex].name }}
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Flutuante de Credencial (Inferior Esquerdo) -->
             <div class="absolute -bottom-5 -left-4 sm:-left-8 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md p-3.5 rounded-2xl border border-gray-200 dark:border-gray-700/80 shadow-xl flex items-center gap-3 z-20">
               <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/80 text-blue-600 dark:text-blue-400 flex items-center justify-center font-black text-sm border border-blue-100 dark:border-blue-900/60">
-                UFPE
+                PPGA
               </div>
               <div class="text-left pr-2">
                 <div class="text-[11px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
-                  Pós-Graduação
+                  Pós-Graduação UFPE
                 </div>
                 <div class="text-xs font-bold text-gray-900 dark:text-white">
-                  Mestranda em Ciências Sociais
+                  Mestranda em Antropologia
                 </div>
               </div>
             </div>
@@ -243,13 +350,13 @@ const formations = [
             </h2>
             <div class="space-y-4 text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed font-normal">
               <p>
-                Graduada e mestranda em Ciências Sociais pela <strong>Universidade Federal de Pernambuco (UFPE)</strong>, minha atuação une a profundidade investigativa das ciências humanas ao rigor estatístico aplicado à resolução de problemas contemporâneos.
+                Graduada em Ciências Sociais e mestranda em Antropologia pelo <strong>Programa de Pós-Graduação em Antropologia da Universidade Federal de Pernambuco (PPGA/UFPE)</strong>, minha atuação une a profundidade investigativa das ciências humanas ao rigor estatístico aplicado à resolução de problemas contemporâneos.
               </p>
               <p>
-                Possuo experiência sólida em coleta, tratamento e análise de dados com <strong>IBM SPSS</strong>, <strong>Power BI</strong> e <strong>Excel Avançado</strong>, atuando tanto em pesquisas de campo quantitativas e qualitativas quanto na gestão de indicadores, logística e articulação em fóruns e eventos institucionais.
+                Possuo experiência sólida em coleta, tratamento e análise de dados com <strong>IBM SPSS</strong>, <strong>Power BI</strong> e <strong>Excel Avançado</strong>, atuando tanto em pesquisas de campo quantitativas e etnográficas quanto na gestão de indicadores, logística e articulação em fóruns e eventos institucionais.
               </p>
               <p>
-                Meu foco é investigar tendências, compreender dinâmicas populacionais e comportamentos sociais para embasar decisões estratégicas de negócios, políticas públicas e iniciativas de impacto.
+                Meu foco é investigar tendências, compreender dinâmicas socioculturais e comportamentos humanos para embasar decisões estratégicas de negócios, políticas públicas e iniciativas de impacto.
               </p>
             </div>
           </div>
@@ -264,7 +371,7 @@ const formations = [
                 Rigor Metodológico
               </h3>
               <p class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-                Desenho de instrumentos precisos de coleta, amostragem e análise ética de dados sociais.
+                Desenho de instrumentos precisos de coleta, imersão etnográfica e análise ética de dados sociais.
               </p>
             </div>
 
@@ -521,8 +628,11 @@ const formations = [
         <h2 class="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white mb-4 tracking-tight">
           Pronta para novas pesquisas e desafios analíticos.
         </h2>
-        <p class="text-gray-600 dark:text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
-          Disponível para pesquisas aplicadas, consultoria em dados sociais, estruturação de indicadores e gestão de projetos.
+        <p class="text-gray-600 dark:text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed min-h-[3rem]">
+          Disponível para
+          <span class="inline-block font-semibold text-blue-600 dark:text-blue-400 border-r-2 border-blue-600 dark:border-blue-400 pr-1 animate-blink">
+            {{ currentContactWord }}
+          </span>
         </p>
 
         <!-- Informações de Contato Direto -->
@@ -586,3 +696,19 @@ const formations = [
     </footer>
   </div>
 </template>
+
+<style scoped>
+.animate-blink {
+  animation: blink-caret 0.8s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: currentColor;
+  }
+}
+</style>
