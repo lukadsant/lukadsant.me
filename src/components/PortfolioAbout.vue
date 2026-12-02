@@ -17,7 +17,7 @@
           <ul class="mt-2 space-y-2">
             <li class="flex items-start gap-2 font-inter text-sm text-white/65 leading-relaxed">
               <span class="text-green-vibrant font-bold mt-0.5">-</span>
-              <span>Atuo ponta a ponta em engenharia de software (Go, Java/Spring Boot, Python, TypeScript, sistemas distribuídos e protocolos de rede).</span>
+              <span>Atuo ponta a ponta em engenharia de software (Go, Python e TypeScript em produção; Java/Spring e protocolos de rede em projetos).</span>
             </li>
             <li class="flex items-start gap-2 font-inter text-sm text-white/65 leading-relaxed">
               <span class="text-green-vibrant font-bold mt-0.5">-</span>

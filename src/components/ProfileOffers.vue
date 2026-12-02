@@ -9,7 +9,7 @@ const offers = [
     included: ['Até 5 páginas', 'Design profissional', 'Responsivo (mobile + desktop)', '2 rodadas de revisão', 'Entrega em 2-3 semanas', 'Suporte após entrega'],
     icon: 'i-lucide-layout-template',
     cta: 'Quero meu site pronto',
-    badge: 'Ideal para começar',
+    badge: 'Presença web',
   },
   {
     title: 'Sistema simples',
@@ -20,7 +20,7 @@ const offers = [
     included: ['Fluxo principal mapeado', 'Painel administrativo', 'Cadastro e edição de dados', '2 rodadas de revisão', 'Entrega em 3-5 semanas', 'Suporte após entrega'],
     icon: 'i-lucide-layout-panel-left',
     cta: 'Quero organizar meu negócio',
-    badge: 'Mais popular',
+    badge: 'Operação interna',
   },
   {
     title: 'Automação',
@@ -31,7 +31,7 @@ const offers = [
     included: ['Mapeamento do processo', 'Integração entre ferramentas', 'Automação da tarefa principal', '2 rodadas de ajuste', 'Entrega em 2-4 semanas', 'Suporte após entrega'],
     icon: 'i-lucide-bot',
     cta: 'Quero economizar tempo',
-    badge: 'Maior impacto',
+    badge: 'Integrações',
   },
 ]
 </script>

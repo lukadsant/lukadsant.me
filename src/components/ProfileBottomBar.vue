@@ -7,7 +7,7 @@
       <div class="flex flex-col items-center md:items-start justify-center px-2 md:pl-4 md:pr-2 flex-shrink-0 text-center md:text-left">
         <span class="text-blue-dark/50 text-[10px] font-bold tracking-widest font-inter">STATUS</span>
         <span class="text-green-vibrant font-outfit font-bold text-[13px] md:text-sm tracking-wide">ATENDIMENTO ABERTO</span>
-        <span class="text-blue-dark/70 font-inter text-xs mt-1">Chamadas começam na semana que vem</span>
+        <span class="text-blue-dark/70 font-inter text-xs mt-1">Atendimento sob consulta · resposta em até 1 dia útil</span>
       </div>
 
       <div class="flex items-center justify-center gap-2 px-2 md:pr-4 flex-shrink-0 opacity-80">

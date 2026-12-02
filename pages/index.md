@@ -1,7 +1,7 @@
 ---
 title: "Luka D'Sant — Desenvolvedor Full Stack Pleno"
 display: ''
-description: "Desenvolvedor Full Stack Pleno em Recife. Construo SaaS multi-tenant, automações de processos críticos e sistemas de IA aplicada em produção (Go, React, Java/Spring, PostgreSQL)."
+description: "Desenvolvedor Full Stack Pleno em Recife. Construo SaaS multi-tenant, automações de processos críticos e IA aplicada em produção (Go, React, Python, PostgreSQL; Java/Spring em projetos)."
 cases:
   - name: 'SIG — SaaS B2B de Gestão de Obras'
     scope: 'Produção'
@@ -25,9 +25,9 @@ cases:
           - 'Binário único, baixo consumo de memória e performance previsível para consultas pesadas de orçamento e contratos.'
           - 'Tipagem estática e concorrência nativa facilitam a manutenção solo com alta confiabilidade.'
     results:
-      - 'Em produção atendendo dezenas de clientes corporativos e contratos ativos de engenharia.'
-      - 'Substituição integral da solução terceirizada por produto proprietário.'
-      - 'Centralização de cronogramas, orçamentos e qualidade em uma única plataforma.'
+      - '5 módulos integrados em produção (Contratos, Fiscalização/RDO, Entregáveis, BI e Qualidade) atendendo dezenas de clientes e contratos ativos.'
+      - 'Substituição integral da solução terceirizada sem interrupção operacional.'
+      - 'Arquitetura híbrida suportando clientes multi-tenant e instâncias dedicadas a partir da mesma base de código.'
     learnings: 'Construir e sustentar um SaaS B2B sozinho reforçou que clareza de modelagem relacional e fronteiras limpas de domínio valem mais do que complexidade prematura.'
 
   - name: 'Intranet Modular, Holerites & IA Híbrida'
@@ -54,11 +54,11 @@ cases:
     results:
       - 'Envio de holerites reduzido de 2 dias manuais para ~30 segundos por lote de 100 documentos (CLT/PJ).'
       - 'Intranet ativa em 3 setores corporativos (DP/RH, Comercial, Financeiro) atendendo dezenas de usuários simultâneos.'
-      - 'Automação complementar Civil3D em .NET/C# reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
+      - 'Automação complementar Civil 3D em .NET/C# (iniciativa interna Inovaenge / ENGECONSULT) reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
     learnings: 'Em ambientes corporativos reais, governança de dados, validação cruzada e tratamento de rate limits são tão críticos quanto a funcionalidade principal.'
 
   - name: 'FieldOps — SaaS de Despacho de Equipes em Campo'
-    scope: 'TCC · Produção'
+    scope: 'TCC · Demo pública'
     diagram: 'fieldops'
     category: 'Full Stack Java & Spring Boot'
     icon: 'i-lucide-map-pin'
@@ -81,7 +81,7 @@ cases:
           - 'Cálculo imediato em memória com custo zero para pré-filtrar e ranquear técnicos próximos.'
           - 'Mantém latência baixa mesmo com múltiplos despachos simultâneos.'
     results:
-      - 'Projeto de Conclusão de Curso (TCC) publicado e operacional em produção no Railway (Frontend + API + Swagger).'
+      - 'Projeto de Conclusão de Curso (TCC) publicado como demo pública funcional no Railway (Frontend + API + Swagger).'
       - 'Arquitetura desacoplada com autenticação JWT, controle de perfis (Gestor, Técnico, Cliente) e healthcheck automatizado.'
     learnings: 'Documentar contratos desde o início com OpenAPI/Swagger e projetar estados finitos no domínio evita retrabalho constante entre backend e frontend.'
 

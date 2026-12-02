@@ -1,24 +1,5 @@
 <script setup lang="ts">
-const metrics = [
-  {
-    value: 'SaaS B2B solo',
-    label: 'Em produção para dezenas de clientes e contratos ativos',
-    detail: 'Go · React · PostgreSQL (multi-tenant + instâncias dedicadas)',
-    icon: 'i-lucide-building-2',
-  },
-  {
-    value: '2 dias → ~30 s',
-    label: 'Envio automatizado de holerites em lote',
-    detail: 'Microsoft Graph API · goroutines · validação cruzada',
-    icon: 'i-lucide-zap',
-  },
-  {
-    value: '~98% menos tempo',
-    label: 'Relatórios topográficos de 2h para 2min',
-    detail: 'Automação .NET/C# integrada ao Civil 3D',
-    icon: 'i-lucide-trending-down',
-  },
-]
+import { metrics } from '~/data/portfolio'
 </script>
 
 <template>

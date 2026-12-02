@@ -129,7 +129,7 @@ const activeCaseIndex = ref(0)
           <div class="flex flex-col md:flex-row gap-6">
             <div class="flex-1 bg-green-vibrant/10 border border-green-vibrant/20 rounded-2xl p-5">
               <h4 class="font-outfit font-bold text-sm text-green-dark uppercase tracking-widest mb-3">
-                Resultados (ROI)
+                {{ cases[activeCaseIndex].scope === 'Produção' ? 'Resultados' : 'Entregáveis' }}
               </h4>
               <ul class="space-y-2">
                 <li v-for="res in cases[activeCaseIndex].results" :key="res" class="flex items-center gap-2 font-inter text-sm text-blue-dark/90 font-medium">

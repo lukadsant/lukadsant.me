@@ -279,7 +279,7 @@ function handleDesignClick(event: MouseEvent) {
           Desenvolvedor Full Stack Pleno.
         </p>
         <p class="text-white/80 font-inter text-[13px] md:text-base mt-2 md:mt-3 leading-snug w-[62%] md:w-[54%]">
-          Construo SaaS, automações e sistemas de IA aplicada em produção (Go, React, Java).
+          Construo SaaS, automações e IA aplicada em produção (Go, React, Python; Java/Spring em projetos).
         </p>
       </div>
 

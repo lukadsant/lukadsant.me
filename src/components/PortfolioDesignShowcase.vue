@@ -14,59 +14,27 @@ interface Category {
 
 const categories: Category[] = [
   {
-    title: 'Ilustração Digital',
+    title: 'Character Design & Ilustração',
     images: [
-      { src: '/design-portfolio/munch.png', alt: 'Munch', description: 'Nesse projeto foi proposto a criação de personagem da série de pokemon utilizando a técnica de aquarela.' },
-      { src: '/design-portfolio/roserade.png', alt: 'Roserade', description: 'Nesse projeto foi proposto a criação de personagem da série de pokemon utilizando a técnica de aquarela.' },
-      { src: '/design-portfolio/arca.png', alt: 'Arca', description: 'Nesse projeto foi proposto a criação de personagem da série de pokemon utilizando a técnica de aquarela.' },
+      { src: '/design-portfolio/charde1.png', alt: 'Character Design — Teoria das Formas', description: 'Character design autoral explorando simbologia e teoria das formas.' },
+      { src: '/design-portfolio/charde2.png', alt: 'Character Design — Lutador', description: 'Conceito de lutador inspirado na fauna da Índia com foco em silhueta.' },
+      { src: '/design-portfolio/roserade.png', alt: 'Estudo de Aquarela — Pokémon', description: 'Estudo de aquarela digital inspirado em Pokémon.' },
     ],
   },
   {
-    title: 'Character Design',
+    title: 'Composição & Identidade Visual',
     images: [
-      { src: '/design-portfolio/charde1.png', alt: 'Character Design 1', description: 'Nesse projeto foi proposto a criação de personagem utilizando simbologias e a teoria de formas.' },
-      { src: '/design-portfolio/charde2.png', alt: 'Character Design 2', description: 'Nesse projeto foi proposto a criação de um personagem de jogo de luta representando um animal da india e também utilizando simbologias e a teoria de formas.' },
-      { src: '/design-portfolio/post3.jpg', alt: 'Character Design 3', description: 'Nesse projeto foi proposto a criação de personagem para um cordel junto com um poema.' },
+      { src: '/design-portfolio/comp1.png', alt: 'Composição Conceitual', description: 'Fotomanipulação conceitual criada para refletir o mundo interior de um personagem.' },
+      { src: '/design-portfolio/comp2.png', alt: 'Pôster de Filme', description: 'Pôster cinematográfico combinando múltiplos elementos e tratamento de luz.' },
+      { src: '/design-portfolio/logo4.jpg', alt: 'Logo Caveira e Lâmpada', description: 'Identidade visual autoral unindo caveira e lâmpada em marca minimalista.' },
     ],
   },
   {
-    title: 'Composição de Imagem',
+    title: 'Animação & Pintura Digital',
     images: [
-      { src: '/design-portfolio/comp1.png', alt: 'Composição 1', description: 'Nesse projeto foi proposto a montagem de uma imagem que reflitisse o interior de uma pessoa.' },
-      { src: '/design-portfolio/comp2.png', alt: 'Composição 2', description: 'Nesse projeto foi proposto a montagem de um pôster de filme utilizando vários elementos.' },
-      { src: '/design-portfolio/comp3.png', alt: 'Composição 3', description: 'Nesse projeto foi proposto a montagem de imagem visando a iluminação.' },
-    ],
-  },
-  {
-    title: 'Logotipagem',
-    images: [
-      { src: '/design-portfolio/logo4.jpg', alt: 'Logo 4', description: 'Nesse projeto foi proposto a criação de uma logo com a fusão de uma caveira e uma lâmpada.' },
-      { src: '/design-portfolio/logo2.jpg', alt: 'Logo 2', description: 'Nesse projeto foi proposto a criação de uma logo para uma marca que tem o gorila como mascote.' },
-      { src: '/design-portfolio/logo3.jpg', alt: 'Logo 3', description: 'Nesse projeto foi proposto a criação de uma logo para um jogo de um morcego.' },
-    ],
-  },
-  {
-    title: 'Social Media',
-    images: [
-      { src: '/design-portfolio/post4.jpg', alt: 'Post 4', description: 'Nesse projeto foi proposto a criação de banner para divulgar um evento.' },
-      { src: '/design-portfolio/post1.jpg', alt: 'Post 1', description: 'Nesse projeto foi proposto a criação de banner motivacional.' },
-      { src: '/design-portfolio/post2.png', alt: 'Post 2', description: 'Nesse projeto foi proposto uma melhoria para o anúncio de um petshop.' },
-    ],
-  },
-  {
-    title: 'Animação',
-    images: [
-      { src: '/design-portfolio/anim1.gif', alt: 'Animação 1', description: 'Nesse projeto foi proposto uma animação de um gato viajante.' },
-      { src: '/design-portfolio/anim2.gif', alt: 'Animação 2', description: 'Nesse projeto foi proposto uma animação de um slime deslizando.' },
-      { src: '/design-portfolio/anim3.gif', alt: 'Animação 3', description: 'Nesse projeto foi proposto uma animação de algo sendo abduzido.' },
-    ],
-  },
-  {
-    title: 'Pintura Digital',
-    images: [
-      { src: '/design-portfolio/pin1.png', alt: 'Pintura 1', description: 'Nesse projeto foi proposto a pintura de um personagem utilizando grayscale.' },
-      { src: '/design-portfolio/pin3.png', alt: 'Pintura 2', description: 'Nesse projeto foi proposto a pintura de objetos de madeira e metais utilizando grayscale.' },
-      { src: '/design-portfolio/pin2.png', alt: 'Pintura 3', description: 'Nesse projeto foi proposto a pintura de cenário utilizando grayscale.' },
+      { src: '/design-portfolio/anim1.gif', alt: 'Animação — Gato Viajante', description: 'Animação 2D em loop de um gato viajante.' },
+      { src: '/design-portfolio/anim2.gif', alt: 'Animação — Slime', description: 'Estudo de timing e squash-and-stretch com slime em movimento.' },
+      { src: '/design-portfolio/pin1.png', alt: 'Pintura Digital em Grayscale', description: 'Estudo de pintura digital de personagem em grayscale (valores e volume).' },
     ],
   },
 ]

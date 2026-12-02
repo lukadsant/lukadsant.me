@@ -1,30 +1,26 @@
 ---
-description: Luka D'Sant's Portfolio
+description: Serviços de desenvolvimento web, sistemas sob medida e automações por Luka D'Sant
 projects:
-  Projetos em destaque:
+  Exemplos de entregas:
     - name: 'Site profissional para consultório'
       link: '#'
-      desc: 'Página clara, acolhedora e focada em gerar contatos sem depender só de indicação.'
+      desc: 'Exemplo de página clara e acolhedora para apresentar serviços e facilitar o contato direto pelo WhatsApp.'
       type: 'Site simples'
-      result: 'Mais contatos'
       icon: 'i-lucide-heart-handshake'
     - name: 'Sistema interno para organizar pedidos'
       link: '#'
-      desc: 'Painel interno para cadastrar, acompanhar e atualizar pedidos sem depender de planilhas soltas, reduzindo retrabalho e centralizando informações.'
+      desc: 'Exemplo de painel administrativo para cadastrar, acompanhar e atualizar pedidos sem depender de planilhas soltas.'
       type: 'Sistema simples'
-      result: 'Menos retrabalho'
       icon: 'i-lucide-clipboard-list'
     - name: 'Automação de tarefas repetitivas'
       link: '#'
-      desc: 'Fluxo que coleta e organiza dados automaticamente, economizando 20+ horas por mês de trabalho manual em relatórios.'
+      desc: 'Exemplo de fluxo que integra ferramentas, coleta dados e gera relatórios automaticamente.'
       type: 'Automação'
-      result: '-20h/mês'
       icon: 'i-lucide-bot'
     - name: 'Landing page para serviço local'
       link: '#'
-      desc: 'Página objetiva para apresentar um serviço, passar confiança e transformar visitas em contatos com uma oferta clara.'
+      desc: 'Exemplo de página objetiva para apresentar uma oferta clara e direcionar visitantes para atendimento.'
       type: 'Landing page'
-      result: 'Mais pedidos'
       icon: 'i-lucide-monitor-smartphone'
 ---
 
