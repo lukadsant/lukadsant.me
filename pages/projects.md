@@ -113,7 +113,7 @@ projects:
       link: '#'
       year: '2025'
       result: '2h → 2min (~98% redução)'
-      desc: 'Iniciativa interna Inovaenge na ENGECONSULT: automação em C#/.NET integrada ao AutoCAD Civil 3D / Revit para geração padronizada de relatórios topográficos a cada 10 pontos notáveis.'
+      desc: 'Inovaenge (programa interno de automação BIM da ENGECONSULT): automação em C#/.NET integrada ao AutoCAD Civil 3D e Revit para geração padronizada de relatórios topográficos a cada 10 pontos notáveis.'
       type: 'C# · .NET · Civil 3D'
       icon: 'i-carbon-model-builder'
 ---

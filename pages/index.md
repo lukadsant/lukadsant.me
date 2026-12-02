@@ -8,6 +8,7 @@ cases:
     diagram: 'sig'
     category: 'SaaS Multi-Tenant & Produto'
     icon: 'i-lucide-building-2'
+    headlineResult: '5 módulos integrados em produção desenvolvidos solo, substituindo solução terceirizada sem interrupção operacional.'
     stack: ['Go', 'React', 'PostgreSQL', 'Multi-Tenant', 'Docker']
     problem: 'A consultoria de engenharia dependia de uma solução terceirizada de baixo padrão arquitetural para acompanhar contratos, orçamentos, aditivos, planejamento e qualidade de grandes obras públicas e privadas.'
     solution:
@@ -35,6 +36,7 @@ cases:
     diagram: 'intranet'
     category: 'Automação & IA Corporativa'
     icon: 'i-carbon-network-4'
+    headlineResult: 'Envio de holerites reduzido de 2 dias para ~30 s por lote de 100 e 3 setores unificados em uma única intranet modular.'
     stack: ['Go (Gin)', 'Vue 3', 'MySQL', 'Redis', 'Casbin', 'Microsoft Graph', 'Ollama (Mistral)', 'Gemini API']
     problem: 'Processos críticos de DP/RH, Comercial e Financeiro eram fragmentados em planilhas, papel e e-mail. O envio quinzenal de holerites consumia 2 dias manuais sujeitos a erro humano, e consultas com IA precisavam evitar exposição de dados sensíveis.'
     solution:
@@ -50,11 +52,11 @@ cases:
       - question: 'Goroutines com controle de rate limit vs envio sequencial?'
         reasons:
           - 'Evita bloqueios de throttling da Microsoft Graph API enquanto reduz drasticamente o tempo total do lote.'
-          - 'A validação cruzada pré-envio elimina falhas de endereçamento de documentos confidenciais.'
+          - 'A validação cruzada pré-envio evita falhas de endereçamento de documentos confidenciais.'
     results:
       - 'Envio de holerites reduzido de 2 dias manuais para ~30 segundos por lote de 100 documentos (CLT/PJ).'
       - 'Intranet ativa em 3 setores corporativos (DP/RH, Comercial, Financeiro) atendendo dezenas de usuários simultâneos.'
-      - 'Automação complementar Civil 3D em .NET/C# (iniciativa interna Inovaenge / ENGECONSULT) reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
+      - 'Assistente RAG híbrido operando com dados sensíveis isolados localmente (Ollama) e consultas gerais na nuvem (Gemini API).'
     learnings: 'Em ambientes corporativos reais, governança de dados, validação cruzada e tratamento de rate limits são tão críticos quanto a funcionalidade principal.'
 
   - name: 'FieldOps — SaaS de Despacho de Equipes em Campo'
@@ -62,6 +64,7 @@ cases:
     diagram: 'fieldops'
     category: 'Full Stack Java & Spring Boot'
     icon: 'i-lucide-map-pin'
+    headlineResult: 'TCC publicado como demo pública funcional no Railway com API REST OpenAPI/Swagger, autenticação JWT e máquina de estados auditável.'
     demo: 'https://fieldopss.up.railway.app/'
     repo: 'https://github.com/SaaS-FullStack-2026/saas-backend'
     stack: ['Java 21', 'Spring Boot', 'JPA / Security', 'React 19', 'PostgreSQL', 'OpenAPI / JWT']
@@ -90,6 +93,7 @@ cases:
     diagram: 'bitmon'
     category: 'Protocolos, Redes & Multi-Linguagem'
     icon: 'i-lucide-cpu'
+    headlineResult: 'Protocolo binário de 64 bytes com CRC32, descoberta P2P UDP em LAN, Cloud Relay e clientes nativos interoperáveis em Go, Rust e Kotlin.'
     repo: 'https://github.com/lukadsant/bitmon'
     stack: ['Go', 'Big-Endian / CRC32', 'UDP P2P LAN', 'Cloud Relay', 'Rust (Win32)', 'Kotlin (Android)']
     problem: 'Aplicar na prática os fundamentos de redes (Modelo OSI, TCP/IP, integridade de pacotes e descoberta em LAN) criando um protocolo aberto e portátil de criaturas digitais sem dependência de servidor central ou DRM.'
@@ -110,7 +114,7 @@ cases:
     results:
       - 'Protocolo aberto versionado no GitHub com especificação formal (SPEC.md) e guias aplicados do Modelo OSI/TCP-IP.'
       - 'Suíte de testes automatizados em Go validando integridade CRC32, decaimento temporal, mitose (BranchID), discovery UDP e relay.'
-      - 'Cliente desktop Windows em Rust com executável único de ~450 KB e 0% de CPU em repouso.'
+      - 'Cliente desktop Windows em Rust com executável único de ~450 KB e ~0% de CPU em repouso.'
     learnings: 'Projetar um protocolo binário do zero e implementá-lo em múltiplas linguagens cristalizou na prática conceitos de endianness, checksums, sockets UDP e camadas OSI.'
 
   - name: 'Bleach Poems (Poetry-as-a-Service)'
@@ -118,6 +122,7 @@ cases:
     diagram: 'bleach'
     category: 'High Performance & Architecture'
     icon: 'i-carbon-flash'
+    headlineResult: 'Arquitetura CQRS + Event-Driven com PostgreSQL, Redis Streams e SSE em Go, eliminando contenção de locks no caminho de leitura.'
     stack: ['Go', 'React', 'PostgreSQL', 'Redis Streams', 'SSE', 'Docker']
     problem: 'Em aplicações tradicionais, usar ORDER BY RANDOM() no PostgreSQL causa exaustão de CPU, atualizar contadores de visualização gera contenção de locks transacionais em picos e short-polling para tempo real satura o servidor.'
     solution:

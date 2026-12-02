@@ -21,7 +21,7 @@ import { metrics } from '~/data/portfolio'
         <p class="font-inter font-semibold text-sm text-blue-dark/85 leading-snug">
           {{ item.label }}
         </p>
-        <p class="font-inter text-[11px] text-blue-dark/55 mt-1.5">
+        <p class="font-inter text-xs md:text-[13px] font-medium text-blue-dark/80 leading-relaxed mt-2">
           {{ item.detail }}
         </p>
       </div>

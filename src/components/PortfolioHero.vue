@@ -242,12 +242,12 @@ function handleDesignClick(event: MouseEvent) {
 
     <div class="w-full max-w-6xl relative z-20">
       <!-- Hero Images -->
-      <div class="absolute bottom-[-56px] right-[-24px] w-[200px] h-[260px] md:bottom-[-96px] md:-right-[50px] md:w-[500px] md:h-[650px] pointer-events-none">
+      <div class="absolute bottom-[-44px] right-0 w-[190px] h-[240px] md:bottom-[-84px] md:right-2 md:w-[440px] md:h-[560px] pointer-events-none">
         <!-- Background Layer: Gdan (Dev Hover) -->
         <img
           src="/gdan.png"
           alt="Gundam Dev Theme"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-125 md:scale-[0.9] origin-bottom -translate-x-4 md:-translate-x-10 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-115 md:scale-[0.85] origin-bottom -translate-x-2 md:-translate-x-8 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
           :class="hoveredAction === 'dev' ? 'opacity-40' : 'opacity-0'"
         >
 
@@ -255,7 +255,7 @@ function handleDesignClick(event: MouseEvent) {
         <img
           src="/gojira.png"
           alt="Gojira Design Theme"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-125 md:scale-[0.9] origin-bottom -translate-x-4 md:-translate-x-10 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-115 md:scale-[0.85] origin-bottom -translate-x-2 md:-translate-x-8 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
           :class="hoveredAction === 'design' ? 'opacity-40' : 'opacity-0'"
         >
 
@@ -264,7 +264,7 @@ function handleDesignClick(event: MouseEvent) {
           ref="avatarRef"
           src="/mypng.png"
           alt="Luka D'Sant"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-10 opacity-100 scale-[1.90] -translate-x-6 md:scale-[1.60] md:translate-x-0 origin-bottom"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-10 opacity-100 scale-[1.40] -translate-x-3 md:scale-[1.30] md:-translate-x-4 origin-bottom"
         >
       </div>
 
@@ -284,50 +284,81 @@ function handleDesignClick(event: MouseEvent) {
       </div>
 
       <!-- Actions -->
-      <div class="mt-6 md:mt-10 flex flex-col md:flex-row md:items-center gap-4 relative z-20">
-        <div class="flex flex-wrap gap-3">
-          <button
-            ref="devBtnRef"
-            :class="portfolioMode === 'development' ? 'bg-green-vibrant text-blue-dark hover:bg-green-vibrant/90' : 'bg-white/10 border border-white/20 text-white hover:bg-white/20'"
-            class="font-inter text-xs md:text-sm font-black uppercase px-5 py-3 rounded-xl tracking-wider shadow-sm transition-colors cursor-pointer inline-flex items-center justify-center"
-            @click="handleDevClick"
-            @mouseenter="hoveredAction = 'dev'"
-            @mouseleave="hoveredAction = null"
+      <div class="mt-6 md:mt-10 flex flex-col gap-3.5 relative z-20 max-w-xl">
+        <!-- Primary Recruiter CTAs -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a
+            href="/curriculo_luka_2026.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="h-11 px-5 bg-green-vibrant hover:bg-green-vibrant/90 text-blue-dark rounded-xl inline-flex items-center justify-center gap-2 font-inter text-xs md:text-sm font-black uppercase tracking-wider shadow-sm transition-colors"
+            title="Baixar Currículo em PDF"
           >
-            DEVELOPMENT
-          </button>
-          <button
-            ref="designBtnRef"
-            :class="portfolioMode === 'design' ? 'bg-green-vibrant text-blue-dark hover:bg-green-vibrant/90' : 'bg-white/10 border border-white/20 text-white hover:bg-white/20'"
-            class="font-inter text-xs md:text-sm font-black uppercase px-5 py-3 rounded-xl tracking-wider shadow-sm transition-colors cursor-pointer inline-flex items-center justify-center"
-            @click="handleDesignClick"
-            @mouseenter="hoveredAction = 'design'"
-            @mouseleave="hoveredAction = null"
+            <div class="i-lucide-file-text w-4 h-4" />
+            <span>Baixar CV</span>
+          </a>
+          <a
+            href="mailto:contato@lukadsant.dev"
+            class="h-11 px-5 bg-white text-blue-dark hover:bg-white/90 rounded-xl inline-flex items-center justify-center gap-2 font-inter text-xs md:text-sm font-black uppercase tracking-wider shadow-sm transition-colors"
+            title="Enviar E-mail"
           >
-            DESIGN
-          </button>
+            <div class="i-lucide-mail w-4 h-4" />
+            <span>E-mail</span>
+          </a>
+          <RouterLink
+            to="/projects"
+            class="h-11 px-4 bg-white/12 border border-white/20 hover:bg-white/20 text-white rounded-xl inline-flex items-center justify-center gap-2 font-inter text-xs md:text-sm font-bold uppercase tracking-wider transition-colors"
+            title="Catálogo Completo de Projetos"
+          >
+            <div class="i-lucide-folder-git-2 w-4 h-4" />
+            <span>Projetos</span>
+          </RouterLink>
         </div>
 
-        <div class="flex flex-wrap gap-2">
-          <a href="https://github.com/lukadsant" target="_blank" rel="noopener noreferrer" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="GitHub">
-            <div class="i-lucide-github w-5 h-5 md:w-6 md:h-6 text-white" />
+        <!-- Secondary: Mode Switcher + Socials -->
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex items-center gap-1 p-1 rounded-xl bg-blue-dark/35 border border-white/15">
+            <button
+              ref="devBtnRef"
+              :class="portfolioMode === 'development' ? 'bg-white text-blue-dark' : 'text-white/80 hover:text-white'"
+              class="font-inter text-[11px] font-black uppercase px-3 py-1.5 rounded-lg tracking-wider transition-colors cursor-pointer"
+              @click="handleDevClick"
+              @mouseenter="hoveredAction = 'dev'"
+              @mouseleave="hoveredAction = null"
+            >
+              Development
+            </button>
+            <button
+              ref="designBtnRef"
+              :class="portfolioMode === 'design' ? 'bg-white text-blue-dark' : 'text-white/80 hover:text-white'"
+              class="font-inter text-[11px] font-black uppercase px-3 py-1.5 rounded-lg tracking-wider transition-colors cursor-pointer"
+              @click="handleDesignClick"
+              @mouseenter="hoveredAction = 'design'"
+              @mouseleave="hoveredAction = null"
+            >
+              Design
+            </button>
+          </div>
+
+          <a
+            href="https://github.com/lukadsant"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="h-9 px-3 bg-white/10 hover:bg-white/20 rounded-xl inline-flex items-center gap-1.5 text-white font-inter text-xs font-semibold transition-colors"
+            title="GitHub"
+          >
+            <div class="i-lucide-github w-4 h-4" />
+            <span>GitHub</span>
           </a>
-          <a href="https://linkedin.com/in/lukadsant" target="_blank" rel="noopener noreferrer" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="LinkedIn">
-            <div class="i-lucide-linkedin w-5 h-5 md:w-6 md:h-6 text-white" />
-          </a>
-          <a href="mailto:contato@lukadsant.dev" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="Email">
-            <div class="i-lucide-mail w-5 h-5 md:w-6 md:h-6 text-white" />
-          </a>
-          <a href="#cases" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="Estudos de Caso">
-            <div class="i-lucide-briefcase w-5 h-5 md:w-6 md:h-6 text-white" />
-          </a>
-          <RouterLink to="/projects" class="h-11 md:h-14 px-4 bg-white/10 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-white/20 transition text-white font-inter text-xs font-bold uppercase tracking-wider" title="Catálogo Completo de Projetos">
-            <div class="i-lucide-folder-git-2 w-4 h-4 md:w-5 md:h-5" />
-            <span class="hidden sm:inline">Projetos</span>
-          </RouterLink>
-          <a href="/curriculo_luka_2026.pdf" target="_blank" rel="noopener noreferrer" class="h-11 md:h-14 px-4 bg-white/10 border border-white/20 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-white/20 transition text-white font-inter text-xs font-bold uppercase tracking-wider" title="Baixar Currículo PDF">
-            <div class="i-lucide-file-text w-4 h-4 md:w-5 md:h-5" />
-            <span>CV</span>
+          <a
+            href="https://linkedin.com/in/lukadsant"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="h-9 px-3 bg-white/10 hover:bg-white/20 rounded-xl inline-flex items-center gap-1.5 text-white font-inter text-xs font-semibold transition-colors"
+            title="LinkedIn"
+          >
+            <div class="i-lucide-linkedin w-4 h-4" />
+            <span>LinkedIn</span>
           </a>
         </div>
       </div>

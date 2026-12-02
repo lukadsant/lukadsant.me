@@ -39,7 +39,7 @@ export const metrics: MetricItem[] = [
   {
     value: '~98% menos tempo',
     label: 'Relatórios topográficos de 2h para 2min',
-    detail: 'Automação .NET/C# no Civil 3D — iniciativa interna Inovaenge / ENGECONSULT',
+    detail: 'Automação .NET/C# no Civil 3D — Inovaenge (programa interno de automação BIM da ENGECONSULT)',
     icon: 'i-lucide-trending-down',
   },
 ]
@@ -52,7 +52,7 @@ export const experiences: ExperienceItem[] = [
     highlights: [
       'Arquitetura e desenvolvimento solo do SIG (SaaS B2B em 5 módulos com Go, React e PostgreSQL), com isolamento multi-tenant e instâncias dedicadas, substituindo solução terceirizada sem parada.',
       'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin) unificando 3 setores (DP/RH, Comercial e Financeiro) em operação simultânea.',
-      'Automações críticas: holerites via Microsoft Graph API + goroutines (2 dias → ~30 s/lote de 100) e automação de relatórios Civil 3D em .NET/C# na iniciativa interna Inovaenge (2h → 2min, ~98%).',
+      'Automações críticas: holerites via Microsoft Graph API + goroutines (2 dias → ~30 s/lote de 100) e relatórios Civil 3D em .NET/C# pelo Inovaenge — programa interno de automação BIM da ENGECONSULT (2h → 2min, ~98%).',
       'Agente de IA (RAG) híbrido (Ollama local para dados sensíveis + Gemini API), ETL em Prefect e reestruturação multi-servidor.',
     ],
   },
@@ -84,9 +84,9 @@ export const education: EducationItem[] = [
     meta: '45h · POO, Spring Boot, Data JPA, Security, Cloud e Spring AI',
   },
   {
-    title: 'Trilha de Redes & Cibersegurança',
+    title: 'Cursos Preparatórios de Redes & Cibersegurança',
     org: 'Cisco Networking Academy',
-    meta: '13ª Maratona Fundamentos de Redes (CCST, 2026) · 11ª Onda CCNA 1 & Cybersecurity · Segurança Digital',
+    meta: 'Trilhas de estudo (preparação): CCST Networking (2026) · CCNA 1 (Introduction to Networks) · Fundamentos de Cibersegurança · Segurança Digital',
   },
   {
     title: 'Formação em CGI, Animação 2D/3D, VFX e Composição',
@@ -112,7 +112,7 @@ export const productionStack: SkillGroup[] = [
 
 export const projectStack: string[] = [
   'Java 21 / Spring Boot (JPA, Security, JUnit 5/Mockito)',
-  'C# / .NET (Automação Civil 3D — Inovaenge)',
+  'C# / .NET (Civil 3D — Inovaenge, programa interno BIM da ENGECONSULT)',
   'Next.js',
   'RAG Híbrido · Ollama · Gemini API · pgvector',
   'Prefect ETL',

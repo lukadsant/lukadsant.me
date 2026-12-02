@@ -62,6 +62,15 @@ const activeCaseIndex = ref(0)
           <h3 class="font-outfit font-black text-3xl text-blue-dark mb-4">
             {{ cases[activeCaseIndex].name }}
           </h3>
+          <div
+            v-if="cases[activeCaseIndex].headlineResult"
+            class="mb-4 px-4 py-3 rounded-xl bg-green-vibrant/15 border border-green-vibrant/30 flex items-start gap-2.5"
+          >
+            <div class="i-lucide-trending-up w-4 h-4 text-green-dark shrink-0 mt-0.5" />
+            <p class="font-inter text-sm font-semibold text-blue-dark leading-snug">
+              {{ cases[activeCaseIndex].headlineResult }}
+            </p>
+          </div>
           <div v-if="cases[activeCaseIndex].repo || cases[activeCaseIndex].demo" class="flex flex-wrap gap-2 mb-4">
             <a
               v-if="cases[activeCaseIndex].demo"
@@ -141,7 +150,7 @@ const activeCaseIndex = ref(0)
 
             <div class="flex-1 bg-blue-dark/5 border border-neutral-light rounded-2xl p-5">
               <h4 class="font-outfit font-bold text-sm text-blue-dark/50 uppercase tracking-widest mb-3">
-                Learnings
+                Aprendizados
               </h4>
               <p class="font-inter text-sm text-blue-dark/80 italic leading-relaxed">
                 {{ cases[activeCaseIndex].learnings }}

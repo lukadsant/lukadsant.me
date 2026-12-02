@@ -9,6 +9,7 @@ interface CaseStudy {
   name: string
   scope?: string
   category: string
+  headlineResult?: string
   demo?: string
   repo?: string
   stack: string[]
@@ -130,6 +131,8 @@ async function run() {
       fullLines.push(`- **Demo:** ${c.demo}`)
     if (c.repo)
       fullLines.push(`- **Repositório:** ${c.repo}`)
+    if (c.headlineResult)
+      fullLines.push(`- **Destaque:** ${c.headlineResult}`)
     fullLines.push('')
     fullLines.push(`**O Problema:** ${c.problem}`)
     fullLines.push('')

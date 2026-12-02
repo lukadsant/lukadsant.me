@@ -9,7 +9,7 @@ import { education, experiences, productionStack, projectStack } from '~/data/po
         Trajetória, Formação & Stack
       </h2>
       <p class="text-white/70 font-inter text-sm md:text-base leading-relaxed max-w-2xl">
-        Experiência prática em produção, formações concluídas e separação transparente entre o que uso no dia a dia e o que apliquei em projetos e estudos.
+        Experiência prática em produção, formações e cursos, e separação transparente entre o que uso no dia a dia e o que apliquei em projetos e estudos.
       </p>
     </div>
 

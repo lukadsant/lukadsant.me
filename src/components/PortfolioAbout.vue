@@ -42,13 +42,13 @@
           </p>
 
           <div class="flex flex-wrap items-center gap-6 mt-8">
-            <a
-              href="mailto:contato@lukadsant.dev"
+            <RouterLink
+              to="/projects"
               class="inline-flex items-center gap-2 text-green-vibrant font-outfit font-bold text-sm uppercase tracking-wide hover:text-white transition-colors"
             >
-              Vamos conversar
+              Ver catálogo de projetos
               <div class="i-lucide-arrow-right w-4 h-4" />
-            </a>
+            </RouterLink>
             <RouterLink
               to="/posts"
               class="inline-flex items-center gap-2 text-white/70 font-outfit font-bold text-sm uppercase tracking-wide hover:text-white transition-colors"

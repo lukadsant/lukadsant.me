@@ -98,5 +98,8 @@ export default defineConfig({
   ],
   safelist: [
     'i-ri-menu-2-fill',
+    'i-lucide-building-2',
+    'i-lucide-zap',
+    'i-lucide-trending-down',
   ],
 })
