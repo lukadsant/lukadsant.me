@@ -59,24 +59,24 @@
           </div>
         </div>
 
-        <div class="relative flex justify-center items-center py-4">
+        <div class="relative flex justify-center items-end h-80">
           <div class="relative w-64 h-64">
             <div class="absolute -inset-2 bg-gradient-to-br from-green-vibrant/20 to-blue-light/20 rounded-3xl blur-lg opacity-60" />
-            <div class="relative w-full h-full bg-gradient-to-br from-blue-light/30 to-green-vibrant/10 border-4 border-neutral-light rounded-3xl shadow-2xl overflow-hidden flex items-end justify-center">
+            <div class="relative z-0 w-full h-full bg-gradient-to-br from-blue-light/30 to-green-vibrant/10 border-4 border-neutral-light rounded-3xl p-2 shadow-2xl">
               <img
                 src="/avatar.png"
                 alt="Luka D'Sant"
-                class="w-full h-full object-contain object-bottom"
+                class="relative z-10 w-[19rem] h-[19rem] rounded-2xl object-cover translate-x-[-0.5rem] translate-y-[-3.9rem] transform"
               >
             </div>
 
             <!-- Ícone decorativo - CPU -->
-            <div class="absolute -top-4 -left-4 w-12 h-12 bg-green-vibrant rounded-2xl border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-10">
+            <div class="absolute -top-4 -left-4 w-12 h-12 bg-green-vibrant rounded-2xl border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-20">
               <div class="i-lucide-cpu w-6 h-6 text-blue-dark" />
             </div>
 
             <!-- Ícone decorativo - código -->
-            <div class="absolute -bottom-4 -right-4 w-12 h-12 bg-blue-light rounded-full border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-10">
+            <div class="absolute -bottom-4 -right-4 w-12 h-12 bg-blue-light rounded-full border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-20">
               <div class="i-lucide-code w-6 h-6 text-blue-dark" />
             </div>
           </div>
