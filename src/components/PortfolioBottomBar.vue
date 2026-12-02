@@ -2,25 +2,25 @@
   <section class="mb-10 px-6">
     <div class="bg-white border border-neutral-light rounded-[2rem] p-6 md:p-10 flex flex-col items-center justify-center text-center shadow-[0_10px_40px_rgba(0,0,0,0.15)]">
       <h2 class="text-blue-dark font-outfit font-black text-3xl md:text-4xl tracking-tighter mb-6">
-        Tem um projeto em mente?
+        Vamos conversar?
       </h2>
 
       <div class="flex flex-col items-start text-left bg-neutral-soft/50 rounded-2xl p-6 mb-8 w-full max-w-md border border-neutral-light/50">
         <p class="font-outfit font-bold text-blue-dark/80 text-sm uppercase tracking-widest mb-4">
-          Sou aberto para:
+          Disponível para:
         </p>
         <div class="space-y-3">
           <div class="flex items-start gap-3">
             <span class="text-green-dark font-bold">→</span>
-            <span class="font-inter text-sm md:text-base text-blue-dark/90 font-medium">Freelance de alto valor (sistemas complexos, AI)</span>
+            <span class="font-inter text-sm md:text-base text-blue-dark font-semibold">Vagas Full-time (Desenvolvedor Full Stack Pleno)</span>
           </div>
           <div class="flex items-start gap-3">
             <span class="text-blue-light font-bold">→</span>
-            <span class="font-inter text-sm md:text-base text-blue-dark/90 font-medium">Consultoria técnica (arquitetura, decisões)</span>
+            <span class="font-inter text-sm md:text-base text-blue-dark/85 font-medium">Consultoria técnica (arquitetura e automação de processos)</span>
           </div>
           <div class="flex items-start gap-3">
             <span class="text-purple-500 font-bold">→</span>
-            <span class="font-inter text-sm md:text-base text-blue-dark/90 font-medium">Full-time (startup, scale-up)</span>
+            <span class="font-inter text-sm md:text-base text-blue-dark/80 font-medium">Freelance sob demanda (sistemas internos e IA aplicada)</span>
           </div>
         </div>
       </div>

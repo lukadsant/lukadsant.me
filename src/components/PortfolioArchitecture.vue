@@ -45,9 +45,9 @@ const architectureQuestions = [
 
     <!-- Transition -->
     <div class="mt-4 md:mt-6 text-center md:text-left">
-      <p class="text-white/80 font-inter font-medium text-sm md:text-base">
-        Toda decisão tem tradeoff. Veja isso na prática nos meus case studies <span class="text-green-vibrant ml-1">↓</span>
-      </p>
+      <a href="#cases" class="text-white/80 hover:text-white font-inter font-medium text-sm md:text-base transition-colors">
+        Veja esses tradeoffs aplicados nos estudos de caso acima <span class="text-green-vibrant ml-1">↑</span>
+      </a>
     </div>
   </section>
 </template>

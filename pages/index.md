@@ -1,7 +1,11 @@
 ---
-description: "Luka D'Sant — Desenvolvedor Full Stack & Engenharia de Sistemas"
+title: "Luka D'Sant — Desenvolvedor Full Stack Pleno"
+display: ''
+description: "Desenvolvedor Full Stack Pleno em Recife. Construo SaaS multi-tenant, automações de processos críticos e sistemas de IA aplicada em produção (Go, React, Java/Spring, PostgreSQL)."
 cases:
   - name: 'SIG — SaaS B2B de Gestão de Obras'
+    scope: 'Produção'
+    diagram: 'sig'
     category: 'SaaS Multi-Tenant & Produto'
     icon: 'i-lucide-building-2'
     stack: ['Go', 'React', 'PostgreSQL', 'Multi-Tenant', 'Docker']
@@ -21,12 +25,41 @@ cases:
           - 'Binário único, baixo consumo de memória e performance previsível para consultas pesadas de orçamento e contratos.'
           - 'Tipagem estática e concorrência nativa facilitam a manutenção solo com alta confiabilidade.'
     results:
-      - 'Em produção com ~40 clientes corporativos distribuídos em ~70 contratos ativos.'
+      - 'Em produção atendendo dezenas de clientes corporativos e contratos ativos de engenharia.'
       - 'Substituição integral da solução terceirizada por produto proprietário.'
       - 'Centralização de cronogramas, orçamentos e qualidade em uma única plataforma.'
     learnings: 'Construir e sustentar um SaaS B2B sozinho reforçou que clareza de modelagem relacional e fronteiras limpas de domínio valem mais do que complexidade prematura.'
 
+  - name: 'Intranet Modular, Holerites & IA Híbrida'
+    scope: 'Produção'
+    diagram: 'intranet'
+    category: 'Automação & IA Corporativa'
+    icon: 'i-carbon-network-4'
+    stack: ['Go (Gin)', 'Vue 3', 'MySQL', 'Redis', 'Casbin', 'Microsoft Graph', 'Ollama (Mistral)', 'Gemini API']
+    problem: 'Processos críticos de DP/RH, Comercial e Financeiro eram fragmentados em planilhas, papel e e-mail. O envio quinzenal de holerites consumia 2 dias manuais sujeitos a erro humano, e consultas com IA precisavam evitar exposição de dados sensíveis.'
+    solution:
+      - 'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin RBAC) centralizando recrutamento Kanban (RecrutaEnge), acompanhamento contratual (CATS), formulários e due diligence.'
+      - 'Automação de holerites integrada à Microsoft Graph API com validação cruzada de dados e controle de rate limit via goroutines.'
+      - 'Assistente virtual corporativo (RAG) com roteamento híbrido: consultas sensíveis processadas localmente via Ollama (Mistral) e consultas gerais via Gemini API.'
+      - 'Orquestração de pipelines ETL com Prefect e reestruturação de infraestrutura multi-servidor (aplicação, IA/vetores, data warehouse, ETL).'
+    tradeoffs:
+      - question: 'Roteamento híbrido (Ollama local + Gemini) vs 100% nuvem?'
+        reasons:
+          - 'Dados sensíveis corporativos permanecem na infraestrutura interna sem exposição externa.'
+          - 'Consultas gerais aproveitam menor latência e maior capacidade na nuvem, validando na prática o trade-off custo/privacidade/latência em hardware CPU-only.'
+      - question: 'Goroutines com controle de rate limit vs envio sequencial?'
+        reasons:
+          - 'Evita bloqueios de throttling da Microsoft Graph API enquanto reduz drasticamente o tempo total do lote.'
+          - 'A validação cruzada pré-envio elimina falhas de endereçamento de documentos confidenciais.'
+    results:
+      - 'Envio de holerites reduzido de 2 dias manuais para ~30 segundos por lote de 100 documentos (CLT/PJ).'
+      - 'Intranet ativa em 3 setores corporativos (DP/RH, Comercial, Financeiro) atendendo dezenas de usuários simultâneos.'
+      - 'Automação complementar Civil3D em .NET/C# reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
+    learnings: 'Em ambientes corporativos reais, governança de dados, validação cruzada e tratamento de rate limits são tão críticos quanto a funcionalidade principal.'
+
   - name: 'FieldOps — SaaS de Despacho de Equipes em Campo'
+    scope: 'TCC · Produção'
+    diagram: 'fieldops'
     category: 'Full Stack Java & Spring Boot'
     icon: 'i-lucide-map-pin'
     demo: 'https://fieldopss.up.railway.app/'
@@ -53,6 +86,8 @@ cases:
     learnings: 'Documentar contratos desde o início com OpenAPI/Swagger e projetar estados finitos no domínio evita retrabalho constante entre backend e frontend.'
 
   - name: 'Bitmon Protocol — Protocolo Binário 64B & Rede P2P'
+    scope: 'Laboratório'
+    diagram: 'bitmon'
     category: 'Protocolos, Redes & Multi-Linguagem'
     icon: 'i-lucide-cpu'
     repo: 'https://github.com/lukadsant/bitmon'
@@ -78,32 +113,9 @@ cases:
       - 'Cliente desktop Windows em Rust com executável único de ~450 KB e 0% de CPU em repouso.'
     learnings: 'Projetar um protocolo binário do zero e implementá-lo em múltiplas linguagens cristalizou na prática conceitos de endianness, checksums, sockets UDP e camadas OSI.'
 
-  - name: 'Intranet Modular, Holerites & IA Híbrida (Engeconsult)'
-    category: 'Automação & IA Corporativa'
-    icon: 'i-carbon-network-4'
-    stack: ['Go (Gin)', 'Vue 3', 'MySQL', 'Redis', 'Casbin', 'Microsoft Graph', 'Ollama (Mistral)', 'Gemini API']
-    problem: 'Processos críticos de DP/RH, Comercial e Financeiro eram fragmentados em planilhas, papel e e-mail. O envio quinzenal de holerites consumia 2 dias manuais sujeitos a erro humano, e consultas com IA precisavam evitar exposição de dados sensíveis.'
-    solution:
-      - 'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin RBAC) centralizando recrutamento Kanban (RecrutaEnge), acompanhamento contratual (CATS), formulários e due diligence.'
-      - 'Automação de holerites integrada à Microsoft Graph API com validação cruzada de dados e controle de rate limit via goroutines.'
-      - 'Assistente virtual corporativo (RAG) com roteamento híbrido: consultas sensíveis processadas localmente via Ollama (Mistral) e consultas gerais via Gemini API.'
-      - 'Orquestração de pipelines ETL com Prefect e reestruturação de infraestrutura multi-servidor (aplicação, IA/vetores, data warehouse, ETL).'
-    tradeoffs:
-      - question: 'Roteamento híbrido (Ollama local + Gemini) vs 100% nuvem?'
-        reasons:
-          - 'Dados sensíveis corporativos permanecem na infraestrutura interna sem exposição externa.'
-          - 'Consultas gerais aproveitam menor latência e maior capacidade na nuvem, validando na prática o trade-off custo/privacidade/latência em hardware CPU-only.'
-      - question: 'Goroutines com controle de rate limit vs envio sequencial?'
-        reasons:
-          - 'Evita bloqueios de throttling da Microsoft Graph API enquanto reduz drasticamente o tempo total do lote.'
-          - 'A validação cruzada pré-envio elimina falhas de endereçamento de documentos confidenciais.'
-    results:
-      - 'Envio de holerites reduzido de 2 dias manuais para ~30 segundos por lote de 100 documentos (CLT/PJ).'
-      - 'Intranet ativa em 3 setores (DP/RH, Comercial, Financeiro) suportando picos de 80 usuários simultâneos.'
-      - 'Automação complementar Civil3D em .NET/C# reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
-    learnings: 'Em ambientes corporativos reais, governança de dados, validação cruzada e tratamento de rate limits são tão críticos quanto a funcionalidade principal.'
-
   - name: 'Bleach Poems (Poetry-as-a-Service)'
+    scope: 'Laboratório'
+    diagram: 'bleach'
     category: 'High Performance & Architecture'
     icon: 'i-carbon-flash'
     stack: ['Go', 'React', 'PostgreSQL', 'Redis Streams', 'SSE', 'Docker']

@@ -275,11 +275,11 @@ function handleDesignClick(event: MouseEvent) {
         <h1 class="font-outfit font-black text-5xl md:text-8xl text-white tracking-tighter leading-[0.9] w-[65%] md:w-[70%] drop-shadow-sm lowercase">
           lukadsant.
         </h1>
-        <p class="text-white/90 font-inter font-medium mt-3 md:mt-6 text-[15px] md:text-xl">
-          Engenheiro de Sistemas Especialista em IA, Automação e Arquitetura Escalável.
+        <p class="text-white/95 font-inter font-semibold mt-3 md:mt-6 text-[15px] md:text-xl">
+          Desenvolvedor Full Stack Pleno.
         </p>
-        <p class="text-white/80 font-inter text-[13px] md:text-base mt-2 md:mt-4 leading-snug w-[60%] md:w-[50%]">
-          Design + código = soluções que não só funcionam, mas que as pessoas gostam de usar.
+        <p class="text-white/80 font-inter text-[13px] md:text-base mt-2 md:mt-3 leading-snug w-[62%] md:w-[54%]">
+          Construo SaaS, automações e sistemas de IA aplicada em produção (Go, React, Java).
         </p>
       </div>
 

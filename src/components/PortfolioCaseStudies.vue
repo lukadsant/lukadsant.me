@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import PortfolioCaseDiagram from './PortfolioCaseDiagram.vue'
 
 defineProps<{ cases: any[] }>()
 
@@ -28,6 +29,15 @@ const activeCaseIndex = ref(0)
           @click="activeCaseIndex = idx"
         >
           <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span
+                v-if="c.scope"
+                class="text-[9px] uppercase font-inter font-bold tracking-widest px-1.5 py-0.5 rounded"
+                :class="activeCaseIndex === idx ? 'bg-green-vibrant/25 text-green-dark' : 'bg-white/10 text-white/65'"
+              >
+                {{ c.scope }}
+              </span>
+            </div>
             <h3 class="font-outfit font-bold text-base transition-colors" :class="activeCaseIndex === idx ? 'text-blue-dark' : 'text-white/80 group-hover:text-white'">
               {{ c.name }}
             </h3>
@@ -81,6 +91,8 @@ const activeCaseIndex = ref(0)
         </div>
 
         <div class="space-y-8">
+          <PortfolioCaseDiagram v-if="cases[activeCaseIndex].diagram" :id="cases[activeCaseIndex].diagram" />
+
           <div>
             <h4 class="font-outfit font-bold text-lg text-blue-dark flex items-center gap-2 mb-3">
               <div class="i-lucide-lightbulb w-5 h-5 text-green-dark" />

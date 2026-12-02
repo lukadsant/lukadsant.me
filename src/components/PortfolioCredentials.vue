@@ -5,8 +5,8 @@ const experiences = [
     company: 'ENGECONSULT Consultores Técnicos',
     period: '08/2025 – Atual',
     highlights: [
-      'Arquitetura e desenvolvimento solo do SIG (SaaS B2B em Go, React e PostgreSQL) em uso por ~40 clientes em ~70 contratos ativos.',
-      'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin) usada por 3 setores com picos de 80 usuários simultâneos.',
+      'Arquitetura e desenvolvimento solo do SIG (SaaS B2B em Go, React e PostgreSQL) em produção para dezenas de clientes e contratos ativos, com modelo multi-tenant e instâncias dedicadas.',
+      'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin) unificando 3 setores (DP/RH, Comercial e Financeiro) em operação simultânea.',
       'Automações críticas: holerites via Microsoft Graph API + goroutines (2 dias → ~30 s/lote de 100) e relatórios Civil3D em .NET/C# (2h → 2min, ~98%).',
       'Agente de IA (RAG) híbrido (Ollama local para dados sensíveis + Gemini API), ETL em Prefect e reestruturação multi-servidor.',
     ],
@@ -26,7 +26,7 @@ const education = [
   {
     title: 'Bacharelado em Ciência da Computação',
     org: 'Uniamérica Centro Universitário',
-    meta: '2023 – 2026 (em andamento)',
+    meta: '2023 – 2026 (conclusão prevista: dez/2026)',
   },
   {
     title: 'FAST — Engenharia de Plataforma & DevOps',
@@ -50,27 +50,29 @@ const education = [
   },
 ]
 
-const skillGroups = [
+const productionStack = [
   {
     label: 'Backend & APIs',
-    items: ['Go (Gin, GORM)', 'Java 21 / Spring Boot', 'Python (FastAPI, Django)', 'Node.js', 'C# (.NET)', 'REST / OpenAPI', 'JWT / Casbin RBAC'],
+    items: ['Go (Gin, GORM)', 'Python (FastAPI, Django)', 'Node.js', 'APIs REST', 'Casbin RBAC'],
   },
   {
     label: 'Frontend',
-    items: ['TypeScript', 'React 19', 'Vue 3 (Pinia)', 'Next.js', 'Tailwind CSS'],
+    items: ['TypeScript', 'React', 'Vue 3 (Pinia)', 'Tailwind CSS'],
   },
   {
-    label: 'Dados & IA Aplicada',
-    items: ['PostgreSQL (pgvector)', 'MySQL', 'Redis (Streams)', 'SQLite', 'ChromaDB', 'RAG Híbrido', 'Ollama', 'Gemini API', 'Spring AI', 'Prefect ETL'],
+    label: 'Dados & Infraestrutura',
+    items: ['PostgreSQL', 'MySQL', 'Redis', 'Docker', 'Git / CI-CD', 'Linux', 'Microsoft Graph API'],
   },
-  {
-    label: 'Redes & Segurança',
-    items: ['TCP/IP', 'Modelo OSI (L1–L4)', 'UDP P2P / Cloud Relay', 'Protocolos Binários (CRC32)', 'Cloudflare Zero Trust', 'OpenSSH', 'nmap', 'tcpdump'],
-  },
-  {
-    label: 'DevOps & Qualidade',
-    items: ['Docker', 'Kubernetes', 'CI/CD', 'GitHub Actions', 'Jenkins', 'NGINX', 'Railway', 'Go testing', 'JUnit 5 / Mockito', 'Playwright', 'Linux (Fedora / WSL2)'],
-  },
+]
+
+const projectStack = [
+  'Java 21 / Spring Boot (JPA, Security, JUnit 5/Mockito)',
+  'C# / .NET (Automação Civil 3D)',
+  'Next.js',
+  'RAG Híbrido · Ollama · Gemini API · pgvector',
+  'Prefect ETL',
+  'Wails · Playwright',
+  'TCP/IP · Modelo OSI · UDP P2P · Cloudflare Zero Trust',
 ]
 </script>
 
@@ -81,7 +83,7 @@ const skillGroups = [
         Trajetória, Formação & Stack
       </h2>
       <p class="text-white/70 font-inter text-sm md:text-base leading-relaxed max-w-2xl">
-        Experiência prática em produção, formações especializadas e competências comprovadas por projetos reais.
+        Experiência prática em produção, formações concluídas e separação transparente entre o que uso no dia a dia e o que apliquei em projetos e estudos.
       </p>
     </div>
 
@@ -150,30 +152,57 @@ const skillGroups = [
       </div>
     </div>
 
-    <!-- Stack Técnica -->
-    <div class="bg-neutral-soft border border-neutral-light rounded-3xl p-6 shadow-sm">
-      <h3 class="font-outfit font-bold text-blue-dark text-lg flex items-center gap-2 mb-5">
-        <div class="i-lucide-layers w-5 h-5 text-green-dark" />
-        Competências Técnicas
-      </h3>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div
-          v-for="group in skillGroups"
-          :key="group.label"
-          class="bg-white/70 border border-neutral-light/70 rounded-2xl p-4"
-        >
-          <p class="font-outfit font-bold text-xs uppercase tracking-widest text-blue-dark/60 mb-3">
-            {{ group.label }}
-          </p>
-          <div class="flex flex-wrap gap-1.5">
-            <span
-              v-for="skill in group.items"
-              :key="skill"
-              class="px-2.5 py-1 bg-blue-dark/5 text-blue-dark border border-neutral-light/60 rounded-lg text-[11px] font-inter font-medium"
-            >
-              {{ skill }}
-            </span>
+    <!-- Stack Técnica em 2 Camadas -->
+    <div class="bg-neutral-soft border border-neutral-light rounded-3xl p-6 shadow-sm space-y-6">
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="font-outfit font-bold text-blue-dark text-lg flex items-center gap-2">
+            <div class="i-lucide-layers w-5 h-5 text-green-dark" />
+            Uso em Produção (Dia a dia)
+          </h3>
+          <span class="text-[10px] font-inter font-bold uppercase tracking-widest text-green-dark bg-green-vibrant/20 px-2.5 py-1 rounded-lg">
+            Stack Principal
+          </span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div
+            v-for="group in productionStack"
+            :key="group.label"
+            class="bg-white/80 border border-neutral-light/70 rounded-2xl p-4"
+          >
+            <p class="font-outfit font-bold text-xs uppercase tracking-widest text-blue-dark/60 mb-3">
+              {{ group.label }}
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span
+                v-for="skill in group.items"
+                :key="skill"
+                class="px-2.5 py-1 bg-blue-dark/5 text-blue-dark border border-neutral-light/60 rounded-lg text-[11px] font-inter font-semibold"
+              >
+                {{ skill }}
+              </span>
+            </div>
           </div>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-neutral-light/70">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h4 class="font-outfit font-bold text-blue-dark/80 text-sm uppercase tracking-wider">
+            Projetos, Automações & Estudos
+          </h4>
+          <span class="text-[11px] font-inter text-blue-dark/55">
+            Aplicado em TCC, automações pontuais ou laboratórios práticos
+          </span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span
+            v-for="item in projectStack"
+            :key="item"
+            class="px-3 py-1.5 bg-white/60 text-blue-dark/80 border border-neutral-light/80 rounded-xl text-xs font-inter font-medium"
+          >
+            {{ item }}
+          </span>
         </div>
       </div>
     </div>
