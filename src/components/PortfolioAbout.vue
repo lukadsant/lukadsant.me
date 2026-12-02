@@ -8,16 +8,16 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
         <div>
           <p class="text-white/85 font-inter text-sm md:text-base leading-relaxed">
-            Sou dev fullstack com formação em design (Escola SAGA, animação e VFX).
+            Sou desenvolvedor Full Stack Pleno (graduando em Ciência da Computação na Uniamérica) com formação complementar em design e produção visual (Escola SAGA — CGI, animação e VFX) e Engenharia de Plataforma (CESAR School).
           </p>
 
           <p class="text-white/65 font-inter text-sm leading-relaxed mt-5">
-            Essa combinação rara significa que:
+            Essa combinação significa que:
           </p>
           <ul class="mt-2 space-y-2">
             <li class="flex items-start gap-2 font-inter text-sm text-white/65 leading-relaxed">
               <span class="text-green-vibrant font-bold mt-0.5">-</span>
-              <span>Entendo de código profundo (Go, Python, distributed systems).</span>
+              <span>Atuo ponta a ponta em engenharia de software (Go, Java/Spring Boot, Python, TypeScript, sistemas distribuídos e protocolos de rede).</span>
             </li>
             <li class="flex items-start gap-2 font-inter text-sm text-white/65 leading-relaxed">
               <span class="text-green-vibrant font-bold mt-0.5">-</span>
@@ -25,49 +25,58 @@
             </li>
             <li class="flex items-start gap-2 font-inter text-sm text-white/65 leading-relaxed">
               <span class="text-green-vibrant font-bold mt-0.5">-</span>
-              <span>Entendo de negócio (trabalhei em ENGECONSULT automatizando processos reais).</span>
+              <span>Entendo de negócio (experiência em produção na ENGECONSULT e 3+ anos no setor de saúde/educação na FPS).</span>
             </li>
           </ul>
 
           <p class="text-white/65 font-inter text-sm leading-relaxed mt-5">
-            Trabalho com sistemas AI (RAG, LLMs), automação complexa (ETL, pipelines) e código que precisa escalar e ser mantido por 5+ anos.
+            Trabalho com SaaS multi-tenant, sistemas de IA aplicada (RAG híbrido, agentes com tool calling), automação de processos críticos (ETL, APIs) e infraestrutura resiliente.
           </p>
 
           <p class="text-white/65 font-inter text-sm leading-relaxed mt-5">
-            Passo meu tempo pensando em decisões arquiteturais, tradeoffs de tecnologia e como transformar ideias confusas em sistemas elegantes.
+            Passo meu tempo pensando em decisões arquiteturais, tradeoffs de tecnologia e como transformar requisitos complexos em sistemas sustentáveis.
           </p>
 
           <p class="text-white/65 font-inter text-sm leading-relaxed mt-5 italic border-l-2 border-white/20 pl-4 py-1">
-            No meu tempo livre: exploro história de early gaming e CRT hardware, para entender como construir sistemas interativos desde os primeiros princípios.
+            No meu tempo livre: exploro história de early gaming, hardware e protocolos binários de baixo nível (como o Bitmon Protocol em 64 bytes) para entender sistemas interativos desde os primeiros princípios.
           </p>
 
-          <a
-            href="mailto:contato@lukadsant.dev"
-            class="inline-flex items-center gap-2 mt-8 text-green-vibrant font-outfit font-bold text-sm uppercase tracking-wide hover:text-white transition-colors"
-          >
-            Estou aberto a projetos onde posso aprender algo novo
-            <div class="i-lucide-arrow-right w-4 h-4" />
-          </a>
+          <div class="flex flex-wrap items-center gap-6 mt-8">
+            <a
+              href="mailto:contato@lukadsant.dev"
+              class="inline-flex items-center gap-2 text-green-vibrant font-outfit font-bold text-sm uppercase tracking-wide hover:text-white transition-colors"
+            >
+              Vamos conversar
+              <div class="i-lucide-arrow-right w-4 h-4" />
+            </a>
+            <RouterLink
+              to="/posts"
+              class="inline-flex items-center gap-2 text-white/70 font-outfit font-bold text-sm uppercase tracking-wide hover:text-white transition-colors"
+            >
+              Ler artigos no Blog
+              <div class="i-lucide-book-open w-4 h-4" />
+            </RouterLink>
+          </div>
         </div>
 
-        <div class="relative flex justify-center items-end h-80">
+        <div class="relative flex justify-center items-center py-4">
           <div class="relative w-64 h-64">
             <div class="absolute -inset-2 bg-gradient-to-br from-green-vibrant/20 to-blue-light/20 rounded-3xl blur-lg opacity-60" />
-            <div class="relative w-full h-full bg-gradient-to-br from-blue-light/30 to-green-vibrant/10 border-4 border-neutral-light rounded-3xl p-2 shadow-2xl overflow-hidden">
+            <div class="relative w-full h-full bg-gradient-to-br from-blue-light/30 to-green-vibrant/10 border-4 border-neutral-light rounded-3xl shadow-2xl overflow-hidden flex items-end justify-center">
               <img
                 src="/avatar.png"
-                alt="Luka"
-                class="w-[19rem] h-[19rem] object-cover translate-x-[-0.5rem] translate-y-[-3.9rem] transform scale-110"
+                alt="Luka D'Sant"
+                class="w-full h-full object-contain object-bottom"
               >
             </div>
 
             <!-- Ícone decorativo - CPU -->
-            <div class="absolute -top-4 -left-4 w-12 h-12 bg-green-vibrant rounded-2xl border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg">
+            <div class="absolute -top-4 -left-4 w-12 h-12 bg-green-vibrant rounded-2xl border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-10">
               <div class="i-lucide-cpu w-6 h-6 text-blue-dark" />
             </div>
 
             <!-- Ícone decorativo - código -->
-            <div class="absolute -bottom-4 -right-4 w-12 h-12 bg-blue-light rounded-full border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg">
+            <div class="absolute -bottom-4 -right-4 w-12 h-12 bg-blue-light rounded-full border-3 border-blue-dark p-2 flex items-center justify-center shadow-lg z-10">
               <div class="i-lucide-code w-6 h-6 text-blue-dark" />
             </div>
           </div>

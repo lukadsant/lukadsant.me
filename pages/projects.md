@@ -1,54 +1,128 @@
 ---
-title: Projects - Luka D'Sant
-display: Projects
-description: List of projects that I am proud of
+title: Projetos - Luka D'Sant
+display: ''
+description: Catálogo completo de projetos em produção, arquitetura, IA aplicada, redes e automação
 wrapperClass: w-full max-w-none
-art: dots
 projects:
-  AI & LLMs:
-    - name: 'Sistema de Recrutamento com IA'
+  SaaS & Produtos:
+    - name: 'SIG — Gestão de Obras (SaaS B2B)'
       link: '#'
-      desc: 'Rankeamento automático de currículos por LLM. RAG híbrido BM25 + vetorial. Stack: FastAPI, Vue 3, Mistral 7B e Gemini API.'
-      type: 'code'
-      icon: 'i-carbon-network-4'
-    - name: 'Assistente Corporativo RAG Híbrido'
+      year: '2025–2026'
+      result: '~40 clientes · ~70 contratos'
+      desc: 'SaaS B2B arquitetado e desenvolvido solo em Go, React e PostgreSQL para contratos, orçamento, aditivos, planejamento e qualidade de obras, com multi-tenant e instâncias dedicadas.'
+      type: 'Go · React · PostgreSQL'
+      icon: 'i-lucide-building-2'
+    - name: 'FieldOps — Gestão de Equipes em Campo (TCC)'
+      link: 'https://fieldopss.up.railway.app/'
+      year: '2026'
+      result: 'Em produção (Railway)'
+      desc: 'SaaS B2B em Java 21, Spring Boot, JPA/Security (JWT), React 19 e PostgreSQL. Despacho por proximidade (Haversine), máquina de estados com auditoria e Swagger/OpenAPI.'
+      type: 'Java 21 · Spring Boot · React'
+      icon: 'i-lucide-map-pin'
+    - name: 'Turbo Dados — Inteligência B2B'
       link: '#'
-      desc: 'Assistente Q&A para uso interno. Busca híbrida semântica + BM25, full-context até 100k caracteres. Dupla sanitização e privacidade via GLiNER.'
-      type: 'code'
-      icon: 'i-carbon-chat-bot'
+      year: '2026'
+      result: '70M+ registros'
+      desc: 'Plataforma de prospecção e consulta cadastral em tempo real sobre base PostgreSQL com mais de 70 milhões de registros, planos Free/Pro/MAX, exportação e API Key.'
+      type: 'Next.js · FastAPI · PostgreSQL'
+      icon: 'i-lucide-zap'
 
-  Data Pipelines & ETL:
-    - name: 'ETL Microsoft 365 → Relacional'
+  Protocolos, Redes & Segurança:
+    - name: 'Bitmon Protocol (64 Bytes + P2P)'
+      link: 'https://github.com/lukadsant/bitmon'
+      year: '2026'
+      result: 'Open Spec · Go / Rust / Kotlin'
+      desc: 'Especificação binária aberta de 64 bytes (Big-Endian, CRC32) com implementação e testes em Go, descoberta P2P via UDP Broadcast/Multicast, Cloud Relay e clientes nativos em Rust/Win32 e Android/Kotlin.'
+      type: 'Go · UDP P2P · Rust · Kotlin'
+      icon: 'i-lucide-cpu'
+    - name: 'LukaRedes — Lab Prático OSI (L1–L4)'
       link: '#'
-      desc: 'Orquestração Prefect para dados do MS Planner. Extrai informações da Graph API e carrega normalizado no PostgreSQL e Oracle.'
-      type: 'code'
+      year: '2026'
+      result: 'Cisco CCST Networking'
+      desc: 'Laboratório prático de redes locais em WSL2 mirrored/Windows cobrindo nmap, arp-scan, análise de tabela ARP, anatomia MAC (OUI/NIC, bits I/G e U/L), PAM-5/PHY e dissecação de pacotes com tcpdump.'
+      type: 'TCP/IP · OSI · tcpdump · nmap'
+      icon: 'i-lucide-network'
+    - name: 'RemoteControl — Zero Trust WSL2'
+      link: '#'
+      year: '2026'
+      result: 'Zero Port Forwarding'
+      desc: 'Acesso remoto seguro ao ambiente WSL2 sem abertura de portas no roteador: Cloudflare Zero Trust Tunnel (cloudflared), OpenSSH em porta customizada (2224), Web Terminal (ttyd) e healthcheck em Bash.'
+      type: 'Cloudflare Zero Trust · SSH · Bash'
+      icon: 'i-lucide-shield-check'
+
+  IA Aplicada & Engenharia de Dados:
+    - name: 'Sunflower Core (Agente Pessoal IA)'
+      link: '#'
+      year: '2026'
+      result: 'Local-First + Tool Calling'
+      desc: 'Plataforma e agente pessoal autônomo (evolução do Life-RAG) com arquitetura híbrida local-first: Ollama, PostgreSQL 16 + pgvector, ChromaDB e perfis isolados.'
+      type: 'Ollama · pgvector · ChromaDB'
+      icon: 'i-lucide-sparkles'
+    - name: 'Engenius / ECAI — RAG Corporativo Híbrido'
+      link: '#'
+      year: '2025–2026'
+      result: 'Privacidade Local + Nuvem'
+      desc: 'Assistente corporativo com roteamento híbrido: consultas sensíveis processadas localmente via Ollama (Mistral) e consultas gerais via Gemini API, equilibrando privacidade, custo e latência.'
+      type: 'RAG · Ollama · Gemini API'
+      icon: 'i-carbon-chat-bot'
+    - name: 'Spring AI — API de Orçamento por Voz'
+      link: '#'
+      year: '2026'
+      result: 'JUnit 5 · Mockito'
+      desc: 'Projeto final do bootcamp Itaú + DIO em Java/Spring Boot com arquitetura em camadas (Domain, Application, Infrastructure), transcrição/resposta em áudio, tool calling e testes automatizados.'
+      type: 'Java · Spring AI · JUnit 5'
+      icon: 'i-lucide-mic'
+    - name: 'Orquestrador ETL (Prefect + Graph API)'
+      link: '#'
+      year: '2025–2026'
+      result: 'Infra Multi-Servidor'
+      desc: 'Pipelines de ETL orquestrados com Prefect em Python para extração e normalização de dados corporativos integrados à Microsoft Graph API e data warehouse interno.'
+      type: 'Python · Prefect · PostgreSQL'
       icon: 'i-carbon-data-base'
 
-  Systems & Automation:
-    - name: 'Intranet — Framework Go + Vue3'
+  Sistemas Internos & Automações:
+    - name: 'Intranet Corporativa Modular'
       link: '#'
-      desc: 'Arquitetura para o desenvolvimento rápido de aplicações internas usando Go (Gin). Conta com RBAC Casbin, upload direto e filas de Redis.'
-      type: 'code'
+      year: '2025–2026'
+      result: '3 setores · 80 usuários simultâneos'
+      desc: 'Plataforma Go (Gin/GORM/Casbin) + Vue 3 + MySQL + Redis com módulos de recrutamento Kanban (RecrutaEnge), acompanhamento contratual (CATS), formulários e due diligence.'
+      type: 'Go · Vue 3 · MySQL · Redis'
       icon: 'i-carbon-application'
-    - name: 'Inovaenge — Automações BIM'
+    - name: 'Automação de Holerites (Microsoft Graph)'
       link: '#'
-      desc: 'Rotinas C# em Civil 3D e Revit para extração automatizada de metadados, relatórios dimensionais avançados e integração interop Excel.'
-      type: 'code'
+      year: '2025–2026'
+      result: '2 dias → ~30 s / lote de 100'
+      desc: 'Automação quinzenal CLT/PJ com validação cruzada de dados e controle de rate limit via goroutines integradas à Microsoft Graph API.'
+      type: 'Go · Goroutines · Graph API'
+      icon: 'i-lucide-send'
+    - name: 'TimeTracker_EC (Desktop + RPA)'
+      link: '#'
+      year: '2026'
+      result: 'Go/Wails + Playwright'
+      desc: 'Ecossistema de apontamento de horas combinando aplicativo desktop em Go + Wails 2 + SQLite e robô Python/Playwright que sincroniza lançamentos com a intranet corporativa.'
+      type: 'Go · Wails · SQLite · Playwright'
+      icon: 'i-lucide-clock'
+    - name: 'Bleach Poems (CQRS + Redis Streams)'
+      link: '#'
+      year: '2025–2026'
+      result: 'Event-Driven + SSE'
+      desc: 'Laboratório de arquitetura distribuída em Go + React separando PostgreSQL (write model) e Redis (read model + Redis Streams) com notificações real-time via Server-Sent Events.'
+      type: 'Go · CQRS · Redis · SSE'
+      icon: 'i-carbon-flash'
+    - name: 'Automação Civil3D (Inovaenge)'
+      link: '#'
+      year: '2025'
+      result: '2h → 2min (~98% redução)'
+      desc: 'Automação em C#/.NET integrada ao AutoCAD Civil 3D para geração padronizada de relatórios topográficos a cada 10 pontos notáveis.'
+      type: 'C# · .NET · Civil 3D'
       icon: 'i-carbon-model-builder'
 ---
 
 <!-- @layout-full-width -->
-<div class="min-h-screen w-full bg-blue-dark text-white font-inter relative pb-32">
-  <div class="max-w-6xl mx-auto w-full pt-10 px-6 relative z-0">
-
-    <div class="flex items-center gap-4 mb-8 cursor-pointer group w-fit" @click="$router.push('/')">
-      <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-white/20 transition-colors">
-        <div class="i-lucide-chevron-left w-6 h-6" />
-      </div>
-      <span class="font-outfit font-semibold tracking-wider text-white">BACK</span>
-    </div>
-
-    <ProfileProjects :projects="frontmatter.projects" />
-
-  </div>
+<div class="min-h-screen w-full bg-blue-dark text-white font-inter relative pb-10">
+<ProjectsHero />
+<div class="max-w-6xl mx-auto w-full pt-10 relative z-0">
+<ProfileProjects :projects="frontmatter.projects" />
+</div>
+<PortfolioFooter />
 </div>

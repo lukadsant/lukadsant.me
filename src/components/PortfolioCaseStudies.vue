@@ -52,6 +52,28 @@ const activeCaseIndex = ref(0)
           <h3 class="font-outfit font-black text-3xl text-blue-dark mb-4">
             {{ cases[activeCaseIndex].name }}
           </h3>
+          <div v-if="cases[activeCaseIndex].repo || cases[activeCaseIndex].demo" class="flex flex-wrap gap-2 mb-4">
+            <a
+              v-if="cases[activeCaseIndex].demo"
+              :href="cases[activeCaseIndex].demo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-dark text-white text-xs font-outfit font-bold uppercase tracking-wider hover:bg-blue-dark/85 transition-colors"
+            >
+              <div class="i-lucide-external-link w-3.5 h-3.5" />
+              Demo ao Vivo
+            </a>
+            <a
+              v-if="cases[activeCaseIndex].repo"
+              :href="cases[activeCaseIndex].repo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-neutral-light text-blue-dark text-xs font-outfit font-bold uppercase tracking-wider hover:bg-neutral-100 transition-colors"
+            >
+              <div class="i-lucide-github w-3.5 h-3.5" />
+              Repositório
+            </a>
+          </div>
           <p class="font-inter text-blue-dark/70 text-sm md:text-base leading-relaxed">
             <strong class="text-blue-dark block mb-1">O Problema:</strong>
             {{ cases[activeCaseIndex].problem }}
@@ -116,6 +138,16 @@ const activeCaseIndex = ref(0)
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="mt-6 flex justify-end">
+      <RouterLink
+        to="/projects"
+        class="inline-flex items-center gap-2 text-green-vibrant hover:text-white font-outfit font-bold text-sm uppercase tracking-wider transition-colors"
+      >
+        Ver catálogo completo de projetos
+        <div class="i-lucide-arrow-right w-4 h-4" />
+      </RouterLink>
     </div>
   </section>
 </template>

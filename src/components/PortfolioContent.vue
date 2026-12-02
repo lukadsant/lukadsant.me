@@ -4,6 +4,7 @@ import PortfolioAbout from './PortfolioAbout.vue'
 import PortfolioArchitecture from './PortfolioArchitecture.vue'
 import PortfolioBottomBar from './PortfolioBottomBar.vue'
 import PortfolioCaseStudies from './PortfolioCaseStudies.vue'
+import PortfolioCredentials from './PortfolioCredentials.vue'
 import PortfolioDesignShowcase from './PortfolioDesignShowcase.vue'
 import PortfolioTrust from './PortfolioTrust.vue'
 
@@ -16,6 +17,8 @@ defineProps<{ cases: any[] }>()
       <PortfolioArchitecture />
       <div class="mx-6 border-t border-white/8 mb-10" />
       <PortfolioCaseStudies :cases="cases" />
+      <div class="mx-6 border-t border-white/8 mb-10" />
+      <PortfolioCredentials />
       <div class="mx-6 border-t border-white/8 mb-10" />
       <PortfolioTrust />
       <div class="mx-6 border-t border-white/8 mb-10" />

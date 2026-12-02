@@ -15,11 +15,13 @@ defineProps<{ projects: Record<string, any[]> }>()
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
       <template v-for="(projectList, category) in projects" :key="category">
-        <a
+        <component
+          :is="item.link && item.link !== '#' ? 'a' : 'div'"
           v-for="(item, idx) in projectList"
           :key="`${category}-${idx}`"
-          :href="item.link !== '#' ? item.link : undefined"
-          target="_blank"
+          :href="item.link && item.link !== '#' ? item.link : undefined"
+          :target="item.link && item.link !== '#' ? '_blank' : undefined"
+          :rel="item.link && item.link !== '#' ? 'noopener noreferrer' : undefined"
           class="block group relative bg-neutral-soft rounded-3xl p-5 border border-neutral-light hover:border-blue-main hover:shadow-md transition-all duration-300 h-full"
         >
           <div class="flex items-start gap-4">
@@ -31,8 +33,11 @@ defineProps<{ projects: Record<string, any[]> }>()
             </div>
             <div class="flex-1 min-w-0 flex flex-col h-full">
               <div class="flex items-center justify-between gap-2 mb-1">
-                <h3 class="font-outfit font-bold text-blue-dark text-[15px] truncate">{{ item.name }}</h3>
-                <span class="text-blue-dark/40 text-[10px] font-bold tracking-widest">{{ item.year || new Date().getFullYear() }}</span>
+                <h3 class="font-outfit font-bold text-blue-dark text-[15px] truncate flex items-center gap-1.5">
+                  <span class="truncate">{{ item.name }}</span>
+                  <div v-if="item.link && item.link !== '#'" class="i-lucide-arrow-up-right w-3.5 h-3.5 text-green-dark shrink-0" />
+                </h3>
+                <span class="text-blue-dark/40 text-[10px] font-bold tracking-widest shrink-0">{{ item.year || new Date().getFullYear() }}</span>
               </div>
               <div v-if="item.result" class="mb-2">
                 <span class="inline-flex items-center gap-1 px-2 py-1 bg-green-vibrant/20 rounded-lg text-green-dark text-[10px] font-bold uppercase tracking-widest border border-green-vibrant/30">
@@ -40,18 +45,20 @@ defineProps<{ projects: Record<string, any[]> }>()
                   {{ item.result }}
                 </span>
               </div>
-              <p class="text-blue-dark/70 font-inter text-xs leading-relaxed line-clamp-3 mb-3 flex-1">{{ item.desc }}</p>
+              <p class="text-blue-dark/70 font-inter text-xs leading-relaxed line-clamp-3 mb-3 flex-1">
+                {{ item.desc }}
+              </p>
               <div class="flex flex-wrap gap-2 mt-auto">
                 <span class="px-2 py-1 bg-green-vibrant/20 rounded-lg text-green-dark text-[10px] font-bold uppercase tracking-widest border border-green-vibrant/30">
                   {{ item.type || 'System' }}
                 </span>
-                <span v-if="category" class="px-2 py-1 bg-green-vibrant/20 rounded-lg text-green-dark text-[10px] font-bold uppercase tracking-widest border border-green-vibrant/30">
+                <span v-if="category" class="px-2 py-1 bg-blue-dark/5 rounded-lg text-blue-dark/75 text-[10px] font-bold uppercase tracking-widest border border-neutral-light/60">
                   {{ category }}
                 </span>
               </div>
             </div>
           </div>
-        </a>
+        </component>
       </template>
     </div>
   </section>

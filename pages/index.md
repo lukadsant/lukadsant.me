@@ -1,88 +1,131 @@
 ---
-description: "Luka D'Sant - Engenheiro de Sistemas"
+description: "Luka D'Sant — Desenvolvedor Full Stack & Engenharia de Sistemas"
 cases:
-  - name: 'Sistema de Recrutamento com IA'
-    category: 'AI & LLMs'
-    icon: 'i-carbon-network-4'
-    stack: ['FastAPI', 'Vue 3', 'Mistral 7B', 'Gemini API', 'PostgreSQL']
-    problem: 'Triagem manual de currículos consumia mais de 10 horas semanais por vaga. A análise de centenas de PDFs era propensa a erros humanos, fadiga e vieses inconscientes na seleção.'
+  - name: 'SIG — SaaS B2B de Gestão de Obras'
+    category: 'SaaS Multi-Tenant & Produto'
+    icon: 'i-lucide-building-2'
+    stack: ['Go', 'React', 'PostgreSQL', 'Multi-Tenant', 'Docker']
+    problem: 'A consultoria de engenharia dependia de uma solução terceirizada de baixo padrão arquitetural para acompanhar contratos, orçamentos, aditivos, planejamento e qualidade de grandes obras públicas e privadas.'
     solution:
-      - 'Sistema automático com LLM para ranqueamento por relevância em menos de 2 minutos.'
-      - 'Busca híbrida avançada (BM25 + embeddings vetoriais) para capturar o contexto exato das vagas.'
-      - 'Camada de sanitização de dados sensíveis via GLiNER para garantir privacidade (LGPD).'
-      - 'Integração transparente com o pipeline de recrutamento já existente da empresa.'
+      - 'Arquitetura e desenvolvimento solo ponta a ponta de uma plataforma SaaS 100% web em Go, React e PostgreSQL.'
+      - 'Modelo híbrido de isolamento suportando operação multi-tenant e instâncias dedicadas para clientes com requisitos específicos.'
+      - 'Módulos integrados para gestão de contratos, medições, aditivos, cronogramas e fiscalização de obras.'
+      - 'Substituição completa da solução terceirizada sem interrupção operacional.'
     tradeoffs:
-      - question: 'Mistral 7B local vs GPT-4?'
+      - question: 'Multi-tenant compartilhado vs Instância dedicada?'
         reasons:
-          - 'Privacidade garantida (dados de candidatos não saem do servidor local).'
-          - 'Custo marginal de inferência comparado a milhares de chamadas GPT-4 mensais.'
-      - question: 'BM25 + Vetorial vs Só embeddings?'
+          - 'A arquitetura multi-tenant reduz custo de manutenção e simplifica deploys para a maioria dos clientes.'
+          - 'Suportar instâncias dedicadas no mesmo código atende clientes enterprise com políticas estritas de isolamento.'
+      - question: 'Go no backend vs stack interpretada?'
         reasons:
-          - 'BM25 captura keywords exatas exigidas nas vagas (ex: "Postgres", "SQL").'
-          - 'Embeddings capturam similaridade semântica para skills relacionadas.'
-          - 'Juntos: alcançaram 95% de recall, contra 78% usando apenas uma abordagem.'
-      - question: 'FastAPI + Vue 3?'
-        reasons:
-          - 'FastAPI suporta picos de carga (1k+ CVs/segundo) com excelente performance assíncrona.'
-          - 'Type safety ponta a ponta (Pydantic + TypeScript) reduz bugs drásticamente.'
+          - 'Binário único, baixo consumo de memória e performance previsível para consultas pesadas de orçamento e contratos.'
+          - 'Tipagem estática e concorrência nativa facilitam a manutenção solo com alta confiabilidade.'
     results:
-      - 'Triagem completa em 2 minutos (antes: 10+ horas).'
-      - 'Redução de viés em 40% nas fases iniciais.'
-      - 'ROI: O sistema pagou seus custos de desenvolvimento em apenas 2 meses.'
-    learnings: 'Se tivesse feito de novo: teria usado Jina AI hybrid search desde o início em vez de implementar e manter o core BM25 manualmente.'
+      - 'Em produção com ~40 clientes corporativos distribuídos em ~70 contratos ativos.'
+      - 'Substituição integral da solução terceirizada por produto proprietário.'
+      - 'Centralização de cronogramas, orçamentos e qualidade em uma única plataforma.'
+    learnings: 'Construir e sustentar um SaaS B2B sozinho reforçou que clareza de modelagem relacional e fronteiras limpas de domínio valem mais do que complexidade prematura.'
 
-  - name: 'ETL Microsoft 365 → Relacional'
-    category: 'Data Pipelines & ETL'
-    icon: 'i-carbon-data-base'
-    stack: ['Prefect', 'Python', 'PostgreSQL', 'Oracle', 'Graph API']
-    problem: 'Dados críticos de projetos estavam presos no ecossistema Microsoft (Planner, Teams, SharePoint). A falta de integração forçava o trabalho duplo em planilhas isoladas, causando divergências nos relatórios gerenciais.'
+  - name: 'FieldOps — SaaS de Despacho de Equipes em Campo'
+    category: 'Full Stack Java & Spring Boot'
+    icon: 'i-lucide-map-pin'
+    demo: 'https://fieldopss.up.railway.app/'
+    repo: 'https://github.com/SaaS-FullStack-2026/saas-backend'
+    stack: ['Java 21', 'Spring Boot', 'JPA / Security', 'React 19', 'PostgreSQL', 'OpenAPI / JWT']
+    problem: 'Equipes técnicas de campo (refrigeração, telecom, manutenção predial) sofrem com gargalos entre o despacho central e o técnico em rota, falta de rastreabilidade de SLA e ausência de transparência para o cliente final.'
     solution:
-      - 'Pipeline de orquestração via Prefect extraindo dados da Graph API.'
-      - 'Normalização de dados complexos aninhados em formato tabular relacional.'
-      - 'Carga incremental no PostgreSQL (para aplicações web) e Oracle (para BI corporativo).'
+      - 'Backend RESTful em Java 21 + Spring Boot (Spring Data JPA, Spring Security com JWT Bearer) e documentação interativa OpenAPI/Swagger.'
+      - 'Despacho inteligente por proximidade geográfica utilizando fórmula de Haversine para sugerir o técnico mais adequado.'
+      - 'Máquina de estados finita estrita (ABERTA → ATRIBUÍDA → EM_DESLOCAMENTO → EM_ATENDIMENTO → CONCLUÍDA) com trilha imutável de auditoria.'
+      - 'Cockpit web em React 19 (mapa em tempo real, Gantt, visão mobile para técnico e rota pública de rastreio com avaliação CSAT).'
     tradeoffs:
-      - question: 'Prefect vs Airflow?'
+      - question: 'Máquina de estados estrita vs status livre no banco?'
         reasons:
-          - 'Menor overhead de infraestrutura inicial e setup mais amigável ao ambiente Windows da empresa.'
-          - 'Facilidade de escrever decorators nativos em Python puro para observability.'
-      - question: 'Batch vs Streaming?'
+          - 'Impede transições inválidas de SLA (ex.: concluir OS sem check-in de atendimento).'
+          - 'Garante conformidade contratual com histórico imutável de quem alterou, quando e por qual motivo.'
+      - question: 'Haversine local vs API paga de roteamento a cada cálculo?'
         reasons:
-          - 'A latência de relatórios (D+1) permitiu usar Batch processing rodando de madrugada.'
-          - 'Complexidade de infraestrutura reduzida e zero concorrência com acessos diurnos de usuários.'
+          - 'Cálculo imediato em memória com custo zero para pré-filtrar e ranquear técnicos próximos.'
+          - 'Mantém latência baixa mesmo com múltiplos despachos simultâneos.'
     results:
-      - 'Centralização de 100% dos dados de planejamento.'
-      - 'Fim do retrabalho manual em 5 setores da empresa.'
-      - 'Dashboards de BI agora refletem a realidade operacional D-0 sem falhas humanas.'
-    learnings: 'Lidar com limites de rateio da Microsoft Graph API requer estratégias pesadas de Exponential Backoff, algo que subestimei nas primeiras execuções massivas.'
+      - 'Projeto de Conclusão de Curso (TCC) publicado e operacional em produção no Railway (Frontend + API + Swagger).'
+      - 'Arquitetura desacoplada com autenticação JWT, controle de perfis (Gestor, Técnico, Cliente) e healthcheck automatizado.'
+    learnings: 'Documentar contratos desde o início com OpenAPI/Swagger e projetar estados finitos no domínio evita retrabalho constante entre backend e frontend.'
+
+  - name: 'Bitmon Protocol — Protocolo Binário 64B & Rede P2P'
+    category: 'Protocolos, Redes & Multi-Linguagem'
+    icon: 'i-lucide-cpu'
+    repo: 'https://github.com/lukadsant/bitmon'
+    stack: ['Go', 'Big-Endian / CRC32', 'UDP P2P LAN', 'Cloud Relay', 'Rust (Win32)', 'Kotlin (Android)']
+    problem: 'Aplicar na prática os fundamentos de redes (Modelo OSI, TCP/IP, integridade de pacotes e descoberta em LAN) criando um protocolo aberto e portátil de criaturas digitais sem dependência de servidor central ou DRM.'
+    solution:
+      - 'Especificação binária fixa de 64 bytes (512 bits) em Big-Endian (Network Byte Order) com Magic Bytes, DNA imutável de 80 bits e checksum IEEE 802.3 CRC32.'
+      - 'Implementação de referência e CLI em Go com testes unitários cobrindo serialização binária, descoberta UDP, portal HTTP/QR, relay e transporte.'
+      - 'Descoberta P2P em rede local via UDP Broadcast/Multicast (porta 9999) + servidor Cloud Relay com códigos temporários de 6 dígitos para atravessar NAT.'
+      - 'Ecossistema interoperável com cliente Desktop nativo em Rust/Win32 (~450 KB, ~2.5 MB RAM), cliente Android em Kotlin (DatagramSocket/MulticastLock) e gerador em Python.'
+    tradeoffs:
+      - question: 'Formato binário fixo de 64 bytes vs JSON?'
+        reasons:
+          - 'Cabe integralmente em tags RFID/NFC simples, QR Codes compactos e datagramas mínimos sem overhead de parser.'
+          - 'Garante determinismo byte-a-byte entre Go, Rust, Kotlin e Python com validação CRC32 imediata.'
+      - question: 'UDP Broadcast na LAN + Cloud Relay vs apenas servidor central?'
+        reasons:
+          - 'Na rede local, dispositivos descobrem uns aos outros em P2P puro sem internet.'
+          - 'Quando em redes distintas (atrás de NAT), o Cloud Relay atua apenas como ponte temporária sem reter estado permanente.'
+    results:
+      - 'Protocolo aberto versionado no GitHub com especificação formal (SPEC.md) e guias aplicados do Modelo OSI/TCP-IP.'
+      - 'Suíte de testes automatizados em Go validando integridade CRC32, decaimento temporal, mitose (BranchID), discovery UDP e relay.'
+      - 'Cliente desktop Windows em Rust com executável único de ~450 KB e 0% de CPU em repouso.'
+    learnings: 'Projetar um protocolo binário do zero e implementá-lo em múltiplas linguagens cristalizou na prática conceitos de endianness, checksums, sockets UDP e camadas OSI.'
+
+  - name: 'Intranet Modular, Holerites & IA Híbrida (Engeconsult)'
+    category: 'Automação & IA Corporativa'
+    icon: 'i-carbon-network-4'
+    stack: ['Go (Gin)', 'Vue 3', 'MySQL', 'Redis', 'Casbin', 'Microsoft Graph', 'Ollama (Mistral)', 'Gemini API']
+    problem: 'Processos críticos de DP/RH, Comercial e Financeiro eram fragmentados em planilhas, papel e e-mail. O envio quinzenal de holerites consumia 2 dias manuais sujeitos a erro humano, e consultas com IA precisavam evitar exposição de dados sensíveis.'
+    solution:
+      - 'Intranet corporativa modular (Go/Gin, Vue 3, MySQL, Redis, Casbin RBAC) centralizando recrutamento Kanban (RecrutaEnge), acompanhamento contratual (CATS), formulários e due diligence.'
+      - 'Automação de holerites integrada à Microsoft Graph API com validação cruzada de dados e controle de rate limit via goroutines.'
+      - 'Assistente virtual corporativo (RAG) com roteamento híbrido: consultas sensíveis processadas localmente via Ollama (Mistral) e consultas gerais via Gemini API.'
+      - 'Orquestração de pipelines ETL com Prefect e reestruturação de infraestrutura multi-servidor (aplicação, IA/vetores, data warehouse, ETL).'
+    tradeoffs:
+      - question: 'Roteamento híbrido (Ollama local + Gemini) vs 100% nuvem?'
+        reasons:
+          - 'Dados sensíveis corporativos permanecem na infraestrutura interna sem exposição externa.'
+          - 'Consultas gerais aproveitam menor latência e maior capacidade na nuvem, validando na prática o trade-off custo/privacidade/latência em hardware CPU-only.'
+      - question: 'Goroutines com controle de rate limit vs envio sequencial?'
+        reasons:
+          - 'Evita bloqueios de throttling da Microsoft Graph API enquanto reduz drasticamente o tempo total do lote.'
+          - 'A validação cruzada pré-envio elimina falhas de endereçamento de documentos confidenciais.'
+    results:
+      - 'Envio de holerites reduzido de 2 dias manuais para ~30 segundos por lote de 100 documentos (CLT/PJ).'
+      - 'Intranet ativa em 3 setores (DP/RH, Comercial, Financeiro) suportando picos de 80 usuários simultâneos.'
+      - 'Automação complementar Civil3D em .NET/C# reduziu relatórios topográficos de 2 horas para 2 minutos (~98% de redução).'
+    learnings: 'Em ambientes corporativos reais, governança de dados, validação cruzada e tratamento de rate limits são tão críticos quanto a funcionalidade principal.'
 
   - name: 'Bleach Poems (Poetry-as-a-Service)'
     category: 'High Performance & Architecture'
     icon: 'i-carbon-flash'
-    stack: ['Go', 'React', 'PostgreSQL', 'Redis', 'Docker', 'SSE']
-    problem: 'Em aplicações tradicionais, usar `ORDER BY RANDOM()` no Postgres causa exaustão de CPU, e somar visualizações (`UPDATE views = views + 1`) gera concorrência severa e locks transacionais durante picos de tráfego. Além disso, short-polling para atualizações em tempo real saturaria rapidamente o servidor.'
+    stack: ['Go', 'React', 'PostgreSQL', 'Redis Streams', 'SSE', 'Docker']
+    problem: 'Em aplicações tradicionais, usar ORDER BY RANDOM() no PostgreSQL causa exaustão de CPU, atualizar contadores de visualização gera contenção de locks transacionais em picos e short-polling para tempo real satura o servidor.'
     solution:
-      - 'Ecossistema CQRS (Separação de Escrita e Leitura), utilizando Postgres como Fonte da Verdade e Redis como Cache O(1) de alta performance.'
-      - 'Event-Driven Architecture (EDA) assíncrona via Redis Streams para analytics e mensageria.'
-      - 'Server-Sent Events (SSE) através de um broker otimizado em Golang para Push Notifications em tempo real.'
-      - 'Motor customizado de SSR no backend para gerar tags Open Graph dinâmicas, garantindo indexação (SEO) por crawlers.'
+      - 'Arquitetura CQRS separando escrita (PostgreSQL como Fonte da Verdade) e leitura (Redis como cache em memória).'
+      - 'Event-Driven Architecture (EDA) assíncrona via Redis Streams para processamento de analytics em background.'
+      - 'Comunicação real-time via Server-Sent Events (SSE) com broker em Go.'
+      - 'Renderização de metadados Open Graph dinâmicos no backend para melhorar indexação por crawlers.'
     tradeoffs:
-      - question: 'CQRS (Postgres + Redis) vs Apenas PostgreSQL?'
-        reasons:
-          - 'Postgres garante integridade (ACID) na inserção de novos poemas pelo Admin.'
-          - 'Redis cuida das leituras e sorteios aleatórios via eventos. `SRANDMEMBER` sorteia IDs nativamente em O(1), blindando o banco relacional.'
       - question: 'Server-Sent Events (SSE) vs WebSockets?'
         reasons:
-          - 'O domínio "Poema Ao Vivo" é estritamente unidirecional (Servidor -> Cliente).'
-          - 'WebSockets traria overhead duplex desnecessário. SSE consome menos recursos, é nativo sobre HTTP e possui reconexão automática.'
-      - question: 'Event Sourcing (Analytics) vs UPDATE Direto no DB?'
+          - 'O fluxo de atualizações em tempo real é estritamente unidirecional (Servidor → Cliente).'
+          - 'SSE roda nativamente sobre HTTP, com menor overhead e reconexão automática.'
+      - question: 'Event-Driven com Redis Streams vs UPDATE direto no DB?'
         reasons:
-          - 'Ao invés de travar a linha de registro por clique, o app publica um evento super leve `PoemViewed` no Redis Stream e já responde ao usuário instantaneamente.'
-          - 'Um Worker em Go processa o stream em background (usando `ZINCRBY`), gerando o Top 5 Poemas instantaneamente sem tocar em disco.'
+          - 'Em vez de travar linhas no PostgreSQL a cada visualização, o evento leve é publicado no stream e a resposta retorna imediatamente.'
+          - 'Workers em Go consomem o stream assincronamente para atualizar rankings sem pressionar disco.'
     results:
-      - 'Latência de leitura drasticamente reduzida para sub-10ms (frações de milissegundo).'
-      - 'Custo marginal de infraestrutura: suporta picos de milhares de conexões simultâneas com uso mínimo de memória e CPU (graças a Goroutines + Redis).'
-      - 'Melhoria absurda na indexabilidade em redes sociais e Google usando links com JSON-LD embutido gerados pelo Go.'
-    learnings: "Se tivesse feito de novo: Teria começado o frontend direto em um framework SSR nativo (Next.js) em vez de React (Vite) client-side. Isso pouparia a criação de um motor customizado de renderização/roteamento no backend Go apenas para resolver SEO de SPA."
+      - 'Separação limpa entre caminho de leitura, escrita e analytics assíncrono em Go.'
+      - 'Baixo consumo de recursos com concorrência nativa (goroutines + channels) e deploy containerizado em Docker/Railway.'
+    learnings: 'Começar projetos com foco em SEO direto em um framework com SSR nativo (como Next.js) poupa construir roteamento customizado para metadados no backend.'
 ---
 
 <!-- @layout-full-width -->

@@ -33,14 +33,14 @@ const categories: Category[] = [
     title: 'Composição de Imagem',
     images: [
       { src: '/design-portfolio/comp1.png', alt: 'Composição 1', description: 'Nesse projeto foi proposto a montagem de uma imagem que reflitisse o interior de uma pessoa.' },
-      { src: '/design-portfolio/comp2.png', alt: 'Composição 2', description: 'Nesse projeto foi proposto a montagem de um post de filme utilizando varios elementos.' },
-      { src: '/design-portfolio/comp3.png', alt: 'Composição 3', description: 'Nesse projeto foi proposto a montagem de de imagem visando a iluminação.' },
+      { src: '/design-portfolio/comp2.png', alt: 'Composição 2', description: 'Nesse projeto foi proposto a montagem de um pôster de filme utilizando vários elementos.' },
+      { src: '/design-portfolio/comp3.png', alt: 'Composição 3', description: 'Nesse projeto foi proposto a montagem de imagem visando a iluminação.' },
     ],
   },
   {
     title: 'Logotipagem',
     images: [
-      { src: '/design-portfolio/logo4.jpg', alt: 'Logo 4', description: 'Nesse projeto foi proposto a criação de uma logo com a fusão de uma caveira e uma lampada.' },
+      { src: '/design-portfolio/logo4.jpg', alt: 'Logo 4', description: 'Nesse projeto foi proposto a criação de uma logo com a fusão de uma caveira e uma lâmpada.' },
       { src: '/design-portfolio/logo2.jpg', alt: 'Logo 2', description: 'Nesse projeto foi proposto a criação de uma logo para uma marca que tem o gorila como mascote.' },
       { src: '/design-portfolio/logo3.jpg', alt: 'Logo 3', description: 'Nesse projeto foi proposto a criação de uma logo para um jogo de um morcego.' },
     ],
@@ -58,14 +58,14 @@ const categories: Category[] = [
     images: [
       { src: '/design-portfolio/anim1.gif', alt: 'Animação 1', description: 'Nesse projeto foi proposto uma animação de um gato viajante.' },
       { src: '/design-portfolio/anim2.gif', alt: 'Animação 2', description: 'Nesse projeto foi proposto uma animação de um slime deslizando.' },
-      { src: '/design-portfolio/anim3.gif', alt: 'Animação 3', description: 'Nesse projeto foi proposto uma animação algo sendo abduzido.' },
+      { src: '/design-portfolio/anim3.gif', alt: 'Animação 3', description: 'Nesse projeto foi proposto uma animação de algo sendo abduzido.' },
     ],
   },
   {
     title: 'Pintura Digital',
     images: [
       { src: '/design-portfolio/pin1.png', alt: 'Pintura 1', description: 'Nesse projeto foi proposto a pintura de um personagem utilizando grayscale.' },
-      { src: '/design-portfolio/pin3.png', alt: 'Pintura 2', description: 'Nesse projeto foi proposto a pintura de um objetos de madeira e metais utilizando grayscale.' },
+      { src: '/design-portfolio/pin3.png', alt: 'Pintura 2', description: 'Nesse projeto foi proposto a pintura de objetos de madeira e metais utilizando grayscale.' },
       { src: '/design-portfolio/pin2.png', alt: 'Pintura 3', description: 'Nesse projeto foi proposto a pintura de cenário utilizando grayscale.' },
     ],
   },

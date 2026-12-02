@@ -308,15 +308,26 @@ function handleDesignClick(event: MouseEvent) {
           </button>
         </div>
 
-        <div class="flex gap-2">
+        <div class="flex flex-wrap gap-2">
+          <a href="https://github.com/lukadsant" target="_blank" rel="noopener noreferrer" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="GitHub">
+            <div class="i-lucide-github w-5 h-5 md:w-6 md:h-6 text-white" />
+          </a>
           <a href="https://linkedin.com/in/lukadsant" target="_blank" rel="noopener noreferrer" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="LinkedIn">
             <div class="i-lucide-linkedin w-5 h-5 md:w-6 md:h-6 text-white" />
           </a>
           <a href="mailto:contato@lukadsant.dev" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="Email">
             <div class="i-lucide-mail w-5 h-5 md:w-6 md:h-6 text-white" />
           </a>
-          <a href="#projects" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="Projetos">
+          <a href="#cases" class="w-11 h-11 md:w-14 md:h-14 bg-white/10 rounded-xl flex items-center justify-center cursor-pointer hover:bg-white/20 transition" title="Estudos de Caso">
             <div class="i-lucide-briefcase w-5 h-5 md:w-6 md:h-6 text-white" />
+          </a>
+          <RouterLink to="/projects" class="h-11 md:h-14 px-4 bg-white/10 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-white/20 transition text-white font-inter text-xs font-bold uppercase tracking-wider" title="Catálogo Completo de Projetos">
+            <div class="i-lucide-folder-git-2 w-4 h-4 md:w-5 md:h-5" />
+            <span class="hidden sm:inline">Projetos</span>
+          </RouterLink>
+          <a href="/curriculo_luka_2026.pdf" target="_blank" rel="noopener noreferrer" class="h-11 md:h-14 px-4 bg-white/10 border border-white/20 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-white/20 transition text-white font-inter text-xs font-bold uppercase tracking-wider" title="Baixar Currículo PDF">
+            <div class="i-lucide-file-text w-4 h-4 md:w-5 md:h-5" />
+            <span>CV</span>
           </a>
         </div>
       </div>
