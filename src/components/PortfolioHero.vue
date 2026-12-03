@@ -242,12 +242,12 @@ function handleDesignClick(event: MouseEvent) {
 
     <div class="w-full max-w-6xl relative z-20">
       <!-- Hero Images -->
-      <div class="absolute bottom-[-44px] right-0 w-[190px] h-[240px] md:bottom-[-84px] md:right-2 md:w-[440px] md:h-[560px] pointer-events-none">
+      <div class="absolute bottom-[-56px] right-[-24px] w-[200px] h-[260px] md:bottom-[-96px] md:-right-[50px] md:w-[500px] md:h-[650px] pointer-events-none">
         <!-- Background Layer: Gdan (Dev Hover) -->
         <img
           src="/gdan.png"
           alt="Gundam Dev Theme"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-115 md:scale-[0.85] origin-bottom -translate-x-2 md:-translate-x-8 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-125 md:scale-[0.9] origin-bottom -translate-x-4 md:-translate-x-10 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
           :class="hoveredAction === 'dev' ? 'opacity-40' : 'opacity-0'"
         >
 
@@ -255,7 +255,7 @@ function handleDesignClick(event: MouseEvent) {
         <img
           src="/gojira.png"
           alt="Gojira Design Theme"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-115 md:scale-[0.85] origin-bottom -translate-x-2 md:-translate-x-8 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-0 scale-125 md:scale-[0.9] origin-bottom -translate-x-4 md:-translate-x-10 mix-blend-luminosity transition-opacity duration-500 ease-in-out"
           :class="hoveredAction === 'design' ? 'opacity-40' : 'opacity-0'"
         >
 
@@ -264,7 +264,7 @@ function handleDesignClick(event: MouseEvent) {
           ref="avatarRef"
           src="/mypng.png"
           alt="Luka D'Sant"
-          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-10 opacity-100 scale-[1.40] -translate-x-3 md:scale-[1.30] md:-translate-x-4 origin-bottom"
+          class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-none z-10 opacity-100 scale-[1.90] -translate-x-6 md:scale-[1.60] md:translate-x-0 origin-bottom"
         >
       </div>
 
